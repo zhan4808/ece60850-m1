@@ -1,0 +1,2000 @@
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 0, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,0)->(t13,3,5)->(a13,8,9)->(t14,12,13)->(h42,16,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 1, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,1)->(t13,4,7)->(a13,10,11)->(t14,14,15)->(h42,18,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 2, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,2)->(t13,5,9)->(a13,12,13)->(t14,16,17)->(h42,20,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 3, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,3)->(t13,6,11)->(a13,14,15)->(t14,18,19)->(h42,22,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 4, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,4)->(t13,7,13)->(a13,16,17)->(t14,20,21)->(h42,24,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 5, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,5)->(t13,8,15)->(a13,18,19)->(t14,22,23)->(h42,26,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 6, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,6)->(t13,9,17)->(a13,20,22)->(t14,25,26)->(h42,29,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 7, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,7)->(t13,10,19)->(a13,22,24)->(t14,27,28)->(h42,31,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 8, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,8)->(t13,11,21)->(a13,24,26)->(t14,29,30)->(h42,33,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 9, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,9)->(t13,12,23)->(a13,26,28)->(t14,31,32)->(h42,35,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 10, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,10)->(t13,13,25)->(a13,28,31)->(t14,34,35)->(h42,38,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 11, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,11)->(t13,14,27)->(a13,30,33)->(t14,36,37)->(h42,40,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 12, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,12)->(t13,15,29)->(a13,32,36)->(t14,39,40)->(h42,43,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 13, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,13)->(t13,16,31)->(a13,34,38)->(t14,41,42)->(h42,45,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 14, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,14)->(t13,17,33)->(a13,36,40)->(t14,43,44)->(h42,47,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 15, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,15)->(t13,18,35)->(a13,38,43)->(t14,46,47)->(h42,50,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 16, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,16)->(t13,19,37)->(a13,40,45)->(t14,48,49)->(h42,52,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 17, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,17)->(t13,20,39)->(a13,42,47)->(t14,50,51)->(h42,54,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 18, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,18)->(t13,21,41)->(a13,44,50)->(t14,53,54)->(h42,57,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 19, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,19)->(t13,22,43)->(a13,46,52)->(t14,55,56)->(h42,59,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 20, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,20)->(t13,23,45)->(a13,48,54)->(t14,57,58)->(h42,61,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 21, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,21)->(t13,24,47)->(a13,50,57)->(t14,60,61)->(h42,64,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 22, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,22)->(t13,25,49)->(a13,52,59)->(t14,62,63)->(h42,66,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 23, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,23)->(t13,26,51)->(a13,54,61)->(t14,64,65)->(h42,68,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 24, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,24)->(t13,27,53)->(a13,56,63)->(t14,66,67)->(h42,70,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 25, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,25)->(t13,28,55)->(a13,58,66)->(t14,69,70)->(h42,73,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 26, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,26)->(t13,29,57)->(a13,60,68)->(t14,71,72)->(h42,75,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 27, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,27)->(t13,30,59)->(a13,62,71)->(t14,74,75)->(h42,78,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 28, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,28)->(t13,31,61)->(a13,64,73)->(t14,76,77)->(h42,80,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 29, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,29)->(t13,32,63)->(a13,66,75)->(t14,78,79)->(h42,82,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 30, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,30)->(t13,33,65)->(a13,68,78)->(t14,81,82)->(h42,85,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 31, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,31)->(t13,34,67)->(a13,70,80)->(t14,83,84)->(h42,87,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 32, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,32)->(t13,35,69)->(a13,72,82)->(t14,85,86)->(h42,89,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 33, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,33)->(t13,36,71)->(a13,74,85)->(t14,88,89)->(h42,92,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 34, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,34)->(t13,37,73)->(a13,76,87)->(t14,90,91)->(h42,94,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 35, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,35)->(t13,38,75)->(a13,78,89)->(t14,92,93)->(h42,96,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 36, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,36)->(t13,39,77)->(a13,80,92)->(t14,95,96)->(h42,99,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 37, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,37)->(t13,40,79)->(a13,82,94)->(t14,97,98)->(h42,101,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 38, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,38)->(t13,41,81)->(a13,84,96)->(t14,99,100)->(h42,103,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 39, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,39)->(t13,42,83)->(a13,86,98)->(t14,101,102)->(h42,105,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 40, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,40)->(t13,43,85)->(a13,88,101)->(t14,104,105)->(h42,108,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 41, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,41)->(t13,44,87)->(a13,90,103)->(t14,106,107)->(h42,110,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 42, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,42)->(t13,45,89)->(a13,92,106)->(t14,109,110)->(h42,113,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 43, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,43)->(t13,46,91)->(a13,94,108)->(t14,111,112)->(h42,115,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 44, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,44)->(t13,47,93)->(a13,96,110)->(t14,113,114)->(h42,117,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 45, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,45)->(t13,48,95)->(a13,98,113)->(t14,116,117)->(h42,120,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 46, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,46)->(t13,49,97)->(a13,100,115)->(t14,118,119)->(h42,122,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 47, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,47)->(t13,50,99)->(a13,102,117)->(t14,120,121)->(h42,124,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 48, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,48)->(t13,51,101)->(a13,104,120)->(t14,123,124)->(h42,127,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 49, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,49)->(t13,52,103)->(a13,106,122)->(t14,125,126)->(h42,129,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 50, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,50)->(t13,53,105)->(a13,108,124)->(t14,127,128)->(h42,131,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 51, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,51)->(t13,54,107)->(a13,110,127)->(t14,130,131)->(h42,134,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 52, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,52)->(t13,55,109)->(a13,112,129)->(t14,132,133)->(h42,136,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 53, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,53)->(t13,56,111)->(a13,114,131)->(t14,134,135)->(h42,138,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 54, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,54)->(t13,57,113)->(a13,116,133)->(t14,136,137)->(h42,140,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 55, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,55)->(t13,58,115)->(a13,118,136)->(t14,139,140)->(h42,143,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 56, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,56)->(t13,59,117)->(a13,120,138)->(t14,141,142)->(h42,145,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 57, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,57)->(t13,60,119)->(a13,122,141)->(t14,144,145)->(h42,148,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 58, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,58)->(t13,61,121)->(a13,124,143)->(t14,146,147)->(h42,150,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 59, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,59)->(t13,62,123)->(a13,126,145)->(t14,148,149)->(h42,152,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 60, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,60)->(t13,63,125)->(a13,128,148)->(t14,151,152)->(h42,155,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 61, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,61)->(t13,64,127)->(a13,130,150)->(t14,153,154)->(h42,157,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 62, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,62)->(t13,65,129)->(a13,132,152)->(t14,155,156)->(h42,159,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 63, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,63)->(t13,66,131)->(a13,134,155)->(t14,158,159)->(h42,162,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 64, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,64)->(t13,67,133)->(a13,136,157)->(t14,160,161)->(h42,164,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 65, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,65)->(t13,68,135)->(a13,138,159)->(t14,162,163)->(h42,166,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 66, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,66)->(t13,69,137)->(a13,140,162)->(t14,165,166)->(h42,169,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 67, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,67)->(t13,70,139)->(a13,142,164)->(t14,167,168)->(h42,171,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 68, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,68)->(t13,71,141)->(a13,144,166)->(t14,169,170)->(h42,173,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 69, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,69)->(t13,72,143)->(a13,146,168)->(t14,171,172)->(h42,175,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 70, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,70)->(t13,73,145)->(a13,148,171)->(t14,174,175)->(h42,178,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 71, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,71)->(t13,74,147)->(a13,150,173)->(t14,176,177)->(h42,180,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 72, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,72)->(t13,75,149)->(a13,152,176)->(t14,179,180)->(h42,183,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 73, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,73)->(t13,76,151)->(a13,154,178)->(t14,181,182)->(h42,185,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 74, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,74)->(t13,77,153)->(a13,156,180)->(t14,183,184)->(h42,187,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 75, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,75)->(t13,78,155)->(a13,158,183)->(t14,186,187)->(h42,190,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 76, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,76)->(t13,79,157)->(a13,160,185)->(t14,188,189)->(h42,192,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 77, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,77)->(t13,80,159)->(a13,162,187)->(t14,190,191)->(h42,194,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 78, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,78)->(t13,81,161)->(a13,164,190)->(t14,193,194)->(h42,197,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 79, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,79)->(t13,82,163)->(a13,166,192)->(t14,195,196)->(h42,199,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 80, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,80)->(t13,83,165)->(a13,168,194)->(t14,197,198)->(h42,201,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 81, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,81)->(t13,84,167)->(a13,170,197)->(t14,200,201)->(h42,204,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 82, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,82)->(t13,85,169)->(a13,172,199)->(t14,202,203)->(h42,206,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 83, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,83)->(t13,86,171)->(a13,174,201)->(t14,204,205)->(h42,208,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 84, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,84)->(t13,87,173)->(a13,176,203)->(t14,206,207)->(h42,210,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 85, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,85)->(t13,88,175)->(a13,178,206)->(t14,209,210)->(h42,213,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 86, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,86)->(t13,89,177)->(a13,180,208)->(t14,211,212)->(h42,215,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 87, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,87)->(t13,90,179)->(a13,182,211)->(t14,214,215)->(h42,218,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 88, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,88)->(t13,91,181)->(a13,184,213)->(t14,216,217)->(h42,220,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 89, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,89)->(t13,92,183)->(a13,186,215)->(t14,218,219)->(h42,222,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 90, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,90)->(t13,93,185)->(a13,188,218)->(t14,221,222)->(h42,225,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 91, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,91)->(t13,94,187)->(a13,190,220)->(t14,223,224)->(h42,227,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 92, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,92)->(t13,95,189)->(a13,192,222)->(t14,225,226)->(h42,229,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 93, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,93)->(t13,96,191)->(a13,194,225)->(t14,228,229)->(h42,232,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 94, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,94)->(t13,97,193)->(a13,196,227)->(t14,230,231)->(h42,234,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 95, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,95)->(t13,98,195)->(a13,198,229)->(t14,232,233)->(h42,236,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 96, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,96)->(t13,99,197)->(a13,200,232)->(t14,235,236)->(h42,239,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 97, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,97)->(t13,100,199)->(a13,202,234)->(t14,237,238)->(h42,241,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 98, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,98)->(t13,101,201)->(a13,204,236)->(t14,239,240)->(h42,243,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 99, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,99)->(t13,102,203)->(a13,206,238)->(t14,241,242)->(h42,245,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 100, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,100)->(t13,103,205)->(a13,208,241)->(t14,244,245)->(h42,248,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 101, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,101)->(t13,104,207)->(a13,210,243)->(t14,246,247)->(h42,250,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 102, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,102)->(t13,105,209)->(a13,212,246)->(t14,249,250)->(h42,253,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 103, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,103)->(t13,106,211)->(a13,214,248)->(t14,251,252)->(h42,255,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 104, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,104)->(t13,107,213)->(a13,216,250)->(t14,253,254)->(h42,257,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 105, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,105)->(t13,108,215)->(a13,218,253)->(t14,256,257)->(h42,260,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 106, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,106)->(t13,109,217)->(a13,220,255)->(t14,258,259)->(h42,262,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 107, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,107)->(t13,110,219)->(a13,222,257)->(t14,260,261)->(h42,264,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 108, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,108)->(t13,111,221)->(a13,224,260)->(t14,263,264)->(h42,267,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 109, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,109)->(t13,112,223)->(a13,226,262)->(t14,265,266)->(h42,269,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 110, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,110)->(t13,113,225)->(a13,228,264)->(t14,267,268)->(h42,271,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 111, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,111)->(t13,114,227)->(a13,230,267)->(t14,270,271)->(h42,274,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 112, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,112)->(t13,115,229)->(a13,232,269)->(t14,272,273)->(h42,276,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 113, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,113)->(t13,116,231)->(a13,234,271)->(t14,274,275)->(h42,278,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 114, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,114)->(t13,117,233)->(a13,236,273)->(t14,276,277)->(h42,280,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 115, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,115)->(t13,118,235)->(a13,238,276)->(t14,279,280)->(h42,283,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 116, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,116)->(t13,119,237)->(a13,240,278)->(t14,281,282)->(h42,285,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 117, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,117)->(t13,120,239)->(a13,242,281)->(t14,284,285)->(h42,288,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 118, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,118)->(t13,121,241)->(a13,244,283)->(t14,286,287)->(h42,290,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 119, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,119)->(t13,122,243)->(a13,246,285)->(t14,288,289)->(h42,292,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 120, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,120)->(t13,123,245)->(a13,248,288)->(t14,291,292)->(h42,295,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 121, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,121)->(t13,124,247)->(a13,250,290)->(t14,293,294)->(h42,297,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 122, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,122)->(t13,125,249)->(a13,252,292)->(t14,295,296)->(h42,299,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 123, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,123)->(t13,126,251)->(a13,254,295)->(t14,298,299)->(h42,302,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 124, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,124)->(t13,127,253)->(a13,256,297)->(t14,300,301)->(h42,304,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 125, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,125)->(t13,128,255)->(a13,258,299)->(t14,302,303)->(h42,306,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 126, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,126)->(t13,129,257)->(a13,260,302)->(t14,305,306)->(h42,309,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 127, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,127)->(t13,130,259)->(a13,262,304)->(t14,307,308)->(h42,311,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 128, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,128)->(t13,131,261)->(a13,264,306)->(t14,309,310)->(h42,313,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 129, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,129)->(t13,132,263)->(a13,266,308)->(t14,311,312)->(h42,315,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 130, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,130)->(t13,133,265)->(a13,268,311)->(t14,314,315)->(h42,318,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 131, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,131)->(t13,134,267)->(a13,270,313)->(t14,316,317)->(h42,320,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 132, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,132)->(t13,135,269)->(a13,272,316)->(t14,319,320)->(h42,323,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 133, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,133)->(t13,136,271)->(a13,274,318)->(t14,321,322)->(h42,325,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 134, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,134)->(t13,137,273)->(a13,276,320)->(t14,323,324)->(h42,327,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 135, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,135)->(t13,138,275)->(a13,278,323)->(t14,326,327)->(h42,330,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 136, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,136)->(t13,139,277)->(a13,280,325)->(t14,328,329)->(h42,332,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 137, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,137)->(t13,140,279)->(a13,282,327)->(t14,330,331)->(h42,334,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 138, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,138)->(t13,141,281)->(a13,284,330)->(t14,333,334)->(h42,337,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 139, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,139)->(t13,142,283)->(a13,286,332)->(t14,335,336)->(h42,339,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 140, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,140)->(t13,143,285)->(a13,288,334)->(t14,337,338)->(h42,341,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 141, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,141)->(t13,144,287)->(a13,290,337)->(t14,340,341)->(h42,344,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 142, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,142)->(t13,145,289)->(a13,292,339)->(t14,342,343)->(h42,346,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 143, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,143)->(t13,146,291)->(a13,294,341)->(t14,344,345)->(h42,348,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 144, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,144)->(t13,147,293)->(a13,296,343)->(t14,346,347)->(h42,350,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 145, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,145)->(t13,148,295)->(a13,298,346)->(t14,349,350)->(h42,353,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 146, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,146)->(t13,149,297)->(a13,300,348)->(t14,351,352)->(h42,355,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 147, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,147)->(t13,150,299)->(a13,302,351)->(t14,354,355)->(h42,358,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 148, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,148)->(t13,151,301)->(a13,304,353)->(t14,356,357)->(h42,360,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 149, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,149)->(t13,152,303)->(a13,306,355)->(t14,358,359)->(h42,362,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 150, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,150)->(t13,153,305)->(a13,308,358)->(t14,361,362)->(h42,365,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 151, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,151)->(t13,154,307)->(a13,310,360)->(t14,363,364)->(h42,367,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 152, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,152)->(t13,155,309)->(a13,312,362)->(t14,365,366)->(h42,369,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 153, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,153)->(t13,156,311)->(a13,314,365)->(t14,368,369)->(h42,372,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 154, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,154)->(t13,157,313)->(a13,316,367)->(t14,370,371)->(h42,374,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 155, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,155)->(t13,158,315)->(a13,318,369)->(t14,372,373)->(h42,376,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 156, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,156)->(t13,159,317)->(a13,320,372)->(t14,375,376)->(h42,379,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 157, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,157)->(t13,160,319)->(a13,322,374)->(t14,377,378)->(h42,381,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 158, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,158)->(t13,161,321)->(a13,324,376)->(t14,379,380)->(h42,383,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 159, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,159)->(t13,162,323)->(a13,326,378)->(t14,381,382)->(h42,385,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 160, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,160)->(t13,163,325)->(a13,328,381)->(t14,384,385)->(h42,388,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 161, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,161)->(t13,164,327)->(a13,330,383)->(t14,386,387)->(h42,390,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 162, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,162)->(t13,165,329)->(a13,332,386)->(t14,389,390)->(h42,393,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 163, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,163)->(t13,166,331)->(a13,334,388)->(t14,391,392)->(h42,395,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 164, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,164)->(t13,167,333)->(a13,336,390)->(t14,393,394)->(h42,397,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 165, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,165)->(t13,168,335)->(a13,338,393)->(t14,396,397)->(h42,400,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 166, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,166)->(t13,169,337)->(a13,340,395)->(t14,398,399)->(h42,402,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 167, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,167)->(t13,170,339)->(a13,342,397)->(t14,400,401)->(h42,404,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 168, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,168)->(t13,171,341)->(a13,344,400)->(t14,403,404)->(h42,407,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 169, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,169)->(t13,172,343)->(a13,346,402)->(t14,405,406)->(h42,409,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 170, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,170)->(t13,173,345)->(a13,348,404)->(t14,407,408)->(h42,411,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 171, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,171)->(t13,174,347)->(a13,350,407)->(t14,410,411)->(h42,414,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 172, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,172)->(t13,175,349)->(a13,352,409)->(t14,412,413)->(h42,416,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 173, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,173)->(t13,176,351)->(a13,354,411)->(t14,414,415)->(h42,418,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 174, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,174)->(t13,177,353)->(a13,356,413)->(t14,416,417)->(h42,420,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 175, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,175)->(t13,178,355)->(a13,358,416)->(t14,419,420)->(h42,423,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 176, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,176)->(t13,179,357)->(a13,360,418)->(t14,421,422)->(h42,425,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 177, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,177)->(t13,180,359)->(a13,362,421)->(t14,424,425)->(h42,428,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 178, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,178)->(t13,181,361)->(a13,364,423)->(t14,426,427)->(h42,430,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 179, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,179)->(t13,182,363)->(a13,366,425)->(t14,428,429)->(h42,432,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 180, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,180)->(t13,183,365)->(a13,368,428)->(t14,431,432)->(h42,435,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 181, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,181)->(t13,184,367)->(a13,370,430)->(t14,433,434)->(h42,437,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 182, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,182)->(t13,185,369)->(a13,372,432)->(t14,435,436)->(h42,439,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 183, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,183)->(t13,186,371)->(a13,374,435)->(t14,438,439)->(h42,442,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 184, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,184)->(t13,187,373)->(a13,376,437)->(t14,440,441)->(h42,444,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 185, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,185)->(t13,188,375)->(a13,378,439)->(t14,442,443)->(h42,446,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 186, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,186)->(t13,189,377)->(a13,380,442)->(t14,445,446)->(h42,449,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 187, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,187)->(t13,190,379)->(a13,382,444)->(t14,447,448)->(h42,451,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 188, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,188)->(t13,191,381)->(a13,384,446)->(t14,449,450)->(h42,453,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 189, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,189)->(t13,192,383)->(a13,386,448)->(t14,451,452)->(h42,455,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 190, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,190)->(t13,193,385)->(a13,388,451)->(t14,454,455)->(h42,458,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 191, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,191)->(t13,194,387)->(a13,390,453)->(t14,456,457)->(h42,460,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 192, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,192)->(t13,195,389)->(a13,392,456)->(t14,459,460)->(h42,463,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 193, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,193)->(t13,196,391)->(a13,394,458)->(t14,461,462)->(h42,465,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 194, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,194)->(t13,197,393)->(a13,396,460)->(t14,463,464)->(h42,467,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 195, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,195)->(t13,198,395)->(a13,398,463)->(t14,466,467)->(h42,470,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 196, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,196)->(t13,199,397)->(a13,400,465)->(t14,468,469)->(h42,472,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 197, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,197)->(t13,200,399)->(a13,402,467)->(t14,470,471)->(h42,474,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 198, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,198)->(t13,201,401)->(a13,404,470)->(t14,473,474)->(h42,477,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 199, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,199)->(t13,202,403)->(a13,406,472)->(t14,475,476)->(h42,479,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 200, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,200)->(t13,203,405)->(a13,408,474)->(t14,477,478)->(h42,481,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 201, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,201)->(t13,204,407)->(a13,410,477)->(t14,480,481)->(h42,484,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 202, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,202)->(t13,205,409)->(a13,412,479)->(t14,482,483)->(h42,486,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 203, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,203)->(t13,206,411)->(a13,414,481)->(t14,484,485)->(h42,488,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 204, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,204)->(t13,207,413)->(a13,416,483)->(t14,486,487)->(h42,490,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 205, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,205)->(t13,208,415)->(a13,418,486)->(t14,489,490)->(h42,493,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 206, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,206)->(t13,209,417)->(a13,420,488)->(t14,491,492)->(h42,495,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 207, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,207)->(t13,210,419)->(a13,422,491)->(t14,494,495)->(h42,498,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 208, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,208)->(t13,211,421)->(a13,424,493)->(t14,496,497)->(h42,500,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 209, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,209)->(t13,212,423)->(a13,426,495)->(t14,498,499)->(h42,502,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 210, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,210)->(t13,213,425)->(a13,428,498)->(t14,501,502)->(h42,505,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 211, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,211)->(t13,214,427)->(a13,430,500)->(t14,503,504)->(h42,507,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 212, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,212)->(t13,215,429)->(a13,432,502)->(t14,505,506)->(h42,509,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 213, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,213)->(t13,216,431)->(a13,434,505)->(t14,508,509)->(h42,512,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 214, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,214)->(t13,217,433)->(a13,436,507)->(t14,510,511)->(h42,514,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 215, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,215)->(t13,218,435)->(a13,438,509)->(t14,512,513)->(h42,516,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 216, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,216)->(t13,219,437)->(a13,440,512)->(t14,515,516)->(h42,519,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 217, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,217)->(t13,220,439)->(a13,442,514)->(t14,517,518)->(h42,521,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 218, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,218)->(t13,221,441)->(a13,444,516)->(t14,519,520)->(h42,523,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 219, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,219)->(t13,222,443)->(a13,446,518)->(t14,521,522)->(h42,525,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 220, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,220)->(t13,223,445)->(a13,448,521)->(t14,524,525)->(h42,528,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 221, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,221)->(t13,224,447)->(a13,450,523)->(t14,526,527)->(h42,530,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 222, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,222)->(t13,225,449)->(a13,452,526)->(t14,529,530)->(h42,533,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 223, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,223)->(t13,226,451)->(a13,454,528)->(t14,531,532)->(h42,535,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 224, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,224)->(t13,227,453)->(a13,456,530)->(t14,533,534)->(h42,537,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 225, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,225)->(t13,228,455)->(a13,458,533)->(t14,536,537)->(h42,540,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 226, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,226)->(t13,229,457)->(a13,460,535)->(t14,538,539)->(h42,542,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 227, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,227)->(t13,230,459)->(a13,462,537)->(t14,540,541)->(h42,544,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 228, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,228)->(t13,231,461)->(a13,464,540)->(t14,543,544)->(h42,547,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 229, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,229)->(t13,232,463)->(a13,466,542)->(t14,545,546)->(h42,549,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 230, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,230)->(t13,233,465)->(a13,468,544)->(t14,547,548)->(h42,551,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 231, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,231)->(t13,234,467)->(a13,470,547)->(t14,550,551)->(h42,554,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 232, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,232)->(t13,235,469)->(a13,472,549)->(t14,552,553)->(h42,556,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 233, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,233)->(t13,236,471)->(a13,474,551)->(t14,554,555)->(h42,558,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 234, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,234)->(t13,237,473)->(a13,476,553)->(t14,556,557)->(h42,560,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 235, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,235)->(t13,238,475)->(a13,478,556)->(t14,559,560)->(h42,563,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 236, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,236)->(t13,239,477)->(a13,480,558)->(t14,561,562)->(h42,565,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 237, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,237)->(t13,240,479)->(a13,482,561)->(t14,564,565)->(h42,568,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 238, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,238)->(t13,241,481)->(a13,484,563)->(t14,566,567)->(h42,570,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 239, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,239)->(t13,242,483)->(a13,486,565)->(t14,568,569)->(h42,572,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 240, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,240)->(t13,243,485)->(a13,488,568)->(t14,571,572)->(h42,575,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 241, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,241)->(t13,244,487)->(a13,490,570)->(t14,573,574)->(h42,577,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 242, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,242)->(t13,245,489)->(a13,492,572)->(t14,575,576)->(h42,579,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 243, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,243)->(t13,246,491)->(a13,494,575)->(t14,578,579)->(h42,582,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 244, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,244)->(t13,247,493)->(a13,496,577)->(t14,580,581)->(h42,584,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 245, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,245)->(t13,248,495)->(a13,498,579)->(t14,582,583)->(h42,586,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 246, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,246)->(t13,249,497)->(a13,500,582)->(t14,585,586)->(h42,589,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 247, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,247)->(t13,250,499)->(a13,502,584)->(t14,587,588)->(h42,591,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 248, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,248)->(t13,251,501)->(a13,504,586)->(t14,589,590)->(h42,593,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 249, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,249)->(t13,252,503)->(a13,506,588)->(t14,591,592)->(h42,595,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 250, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,250)->(t13,253,505)->(a13,508,591)->(t14,594,595)->(h42,598,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 251, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,251)->(t13,254,507)->(a13,510,593)->(t14,596,597)->(h42,600,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 252, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,252)->(t13,255,509)->(a13,512,596)->(t14,599,600)->(h42,603,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 253, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,253)->(t13,256,511)->(a13,514,598)->(t14,601,602)->(h42,605,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 254, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,254)->(t13,257,513)->(a13,516,600)->(t14,603,604)->(h42,607,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 255, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,255)->(t13,258,515)->(a13,518,603)->(t14,606,607)->(h42,610,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 256, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,256)->(t13,259,517)->(a13,520,605)->(t14,608,609)->(h42,612,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 257, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,257)->(t13,260,519)->(a13,522,607)->(t14,610,611)->(h42,614,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 258, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,258)->(t13,261,521)->(a13,524,610)->(t14,613,614)->(h42,617,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 259, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,259)->(t13,262,523)->(a13,526,612)->(t14,615,616)->(h42,619,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 260, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,260)->(t13,263,525)->(a13,528,614)->(t14,617,618)->(h42,621,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 261, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,261)->(t13,264,527)->(a13,530,617)->(t14,620,621)->(h42,624,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 262, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,262)->(t13,265,529)->(a13,532,619)->(t14,622,623)->(h42,626,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 263, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,263)->(t13,266,531)->(a13,534,621)->(t14,624,625)->(h42,628,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 264, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,264)->(t13,267,533)->(a13,536,623)->(t14,626,627)->(h42,630,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 265, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,265)->(t13,268,535)->(a13,538,626)->(t14,629,630)->(h42,633,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 266, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,266)->(t13,269,537)->(a13,540,628)->(t14,631,632)->(h42,635,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 267, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,267)->(t13,270,539)->(a13,542,631)->(t14,634,635)->(h42,638,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 268, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,268)->(t13,271,541)->(a13,544,633)->(t14,636,637)->(h42,640,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 269, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,269)->(t13,272,543)->(a13,546,635)->(t14,638,639)->(h42,642,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 270, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,270)->(t13,273,545)->(a13,548,638)->(t14,641,642)->(h42,645,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 271, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,271)->(t13,274,547)->(a13,550,640)->(t14,643,644)->(h42,647,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 272, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,272)->(t13,275,549)->(a13,552,642)->(t14,645,646)->(h42,649,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 273, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,273)->(t13,276,551)->(a13,554,645)->(t14,648,649)->(h42,652,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 274, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,274)->(t13,277,553)->(a13,556,647)->(t14,650,651)->(h42,654,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 275, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,275)->(t13,278,555)->(a13,558,649)->(t14,652,653)->(h42,656,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 276, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,276)->(t13,279,557)->(a13,560,652)->(t14,655,656)->(h42,659,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 277, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,277)->(t13,280,559)->(a13,562,654)->(t14,657,658)->(h42,661,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 278, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,278)->(t13,281,561)->(a13,564,656)->(t14,659,660)->(h42,663,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 279, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,279)->(t13,282,563)->(a13,566,658)->(t14,661,662)->(h42,665,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 280, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,280)->(t13,283,565)->(a13,568,661)->(t14,664,665)->(h42,668,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 281, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,281)->(t13,284,567)->(a13,570,663)->(t14,666,667)->(h42,670,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 282, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,282)->(t13,285,569)->(a13,572,666)->(t14,669,670)->(h42,673,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 283, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,283)->(t13,286,571)->(a13,574,668)->(t14,671,672)->(h42,675,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 284, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,284)->(t13,287,573)->(a13,576,670)->(t14,673,674)->(h42,677,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 285, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,285)->(t13,288,575)->(a13,578,673)->(t14,676,677)->(h42,680,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 286, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,286)->(t13,289,577)->(a13,580,675)->(t14,678,679)->(h42,682,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 287, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,287)->(t13,290,579)->(a13,582,677)->(t14,680,681)->(h42,684,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 288, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,288)->(t13,291,581)->(a13,584,680)->(t14,683,684)->(h42,687,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 289, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,289)->(t13,292,583)->(a13,586,682)->(t14,685,686)->(h42,689,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 290, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,290)->(t13,293,585)->(a13,588,684)->(t14,687,688)->(h42,691,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 291, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,291)->(t13,294,587)->(a13,590,687)->(t14,690,691)->(h42,694,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 292, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,292)->(t13,295,589)->(a13,592,689)->(t14,692,693)->(h42,696,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 293, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,293)->(t13,296,591)->(a13,594,691)->(t14,694,695)->(h42,698,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 294, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,294)->(t13,297,593)->(a13,596,693)->(t14,696,697)->(h42,700,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 295, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,295)->(t13,298,595)->(a13,598,696)->(t14,699,700)->(h42,703,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 296, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,296)->(t13,299,597)->(a13,600,698)->(t14,701,702)->(h42,705,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 297, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,297)->(t13,300,599)->(a13,602,701)->(t14,704,705)->(h42,708,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 298, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,298)->(t13,301,601)->(a13,604,703)->(t14,706,707)->(h42,710,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 299, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,299)->(t13,302,603)->(a13,606,705)->(t14,708,709)->(h42,712,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 300, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,300)->(t13,303,605)->(a13,608,708)->(t14,711,712)->(h42,715,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 301, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,301)->(t13,304,607)->(a13,610,710)->(t14,713,714)->(h42,717,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 302, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,302)->(t13,305,609)->(a13,612,712)->(t14,715,716)->(h42,719,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 303, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,303)->(t13,306,611)->(a13,614,715)->(t14,718,719)->(h42,722,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 304, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,304)->(t13,307,613)->(a13,616,717)->(t14,720,721)->(h42,724,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 305, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,305)->(t13,308,615)->(a13,618,719)->(t14,722,723)->(h42,726,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 306, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,306)->(t13,309,617)->(a13,620,722)->(t14,725,726)->(h42,729,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 307, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,307)->(t13,310,619)->(a13,622,724)->(t14,727,728)->(h42,731,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 308, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,308)->(t13,311,621)->(a13,624,726)->(t14,729,730)->(h42,733,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 309, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,309)->(t13,312,623)->(a13,626,728)->(t14,731,732)->(h42,735,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 310, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,310)->(t13,313,625)->(a13,628,731)->(t14,734,735)->(h42,738,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 311, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,311)->(t13,314,627)->(a13,630,733)->(t14,736,737)->(h42,740,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 312, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,312)->(t13,315,629)->(a13,632,736)->(t14,739,740)->(h42,743,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 313, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,313)->(t13,316,631)->(a13,634,738)->(t14,741,742)->(h42,745,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 314, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,314)->(t13,317,633)->(a13,636,740)->(t14,743,744)->(h42,747,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 315, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,315)->(t13,318,635)->(a13,638,743)->(t14,746,747)->(h42,750,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 316, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,316)->(t13,319,637)->(a13,640,745)->(t14,748,749)->(h42,752,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 317, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,317)->(t13,320,639)->(a13,642,747)->(t14,750,751)->(h42,754,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 318, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,318)->(t13,321,641)->(a13,644,750)->(t14,753,754)->(h42,757,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 319, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,319)->(t13,322,643)->(a13,646,752)->(t14,755,756)->(h42,759,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 320, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,320)->(t13,323,645)->(a13,648,754)->(t14,757,758)->(h42,761,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 321, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,321)->(t13,324,647)->(a13,650,757)->(t14,760,761)->(h42,764,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 322, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,322)->(t13,325,649)->(a13,652,759)->(t14,762,763)->(h42,766,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 323, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,323)->(t13,326,651)->(a13,654,761)->(t14,764,765)->(h42,768,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 324, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,324)->(t13,327,653)->(a13,656,763)->(t14,766,767)->(h42,770,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 325, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,325)->(t13,328,655)->(a13,658,766)->(t14,769,770)->(h42,773,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 326, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,326)->(t13,329,657)->(a13,660,768)->(t14,771,772)->(h42,775,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 327, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,327)->(t13,330,659)->(a13,662,771)->(t14,774,775)->(h42,778,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 328, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,328)->(t13,331,661)->(a13,664,773)->(t14,776,777)->(h42,780,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 329, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,329)->(t13,332,663)->(a13,666,775)->(t14,778,779)->(h42,782,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 330, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,330)->(t13,333,665)->(a13,668,778)->(t14,781,782)->(h42,785,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 331, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,331)->(t13,334,667)->(a13,670,780)->(t14,783,784)->(h42,787,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 332, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,332)->(t13,335,669)->(a13,672,782)->(t14,785,786)->(h42,789,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 333, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,333)->(t13,336,671)->(a13,674,785)->(t14,788,789)->(h42,792,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 334, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,334)->(t13,337,673)->(a13,676,787)->(t14,790,791)->(h42,794,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 335, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,335)->(t13,338,675)->(a13,678,789)->(t14,792,793)->(h42,796,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 336, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,336)->(t13,339,677)->(a13,680,792)->(t14,795,796)->(h42,799,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 337, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,337)->(t13,340,679)->(a13,682,794)->(t14,797,798)->(h42,801,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 338, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,338)->(t13,341,681)->(a13,684,796)->(t14,799,800)->(h42,803,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 339, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,339)->(t13,342,683)->(a13,686,798)->(t14,801,802)->(h42,805,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 340, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,340)->(t13,343,685)->(a13,688,801)->(t14,804,805)->(h42,808,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 341, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,341)->(t13,344,687)->(a13,690,803)->(t14,806,807)->(h42,810,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 342, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,342)->(t13,345,689)->(a13,692,806)->(t14,809,810)->(h42,813,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 343, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,343)->(t13,346,691)->(a13,694,808)->(t14,811,812)->(h42,815,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 344, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,344)->(t13,347,693)->(a13,696,810)->(t14,813,814)->(h42,817,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 345, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,345)->(t13,348,695)->(a13,698,813)->(t14,816,817)->(h42,820,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 346, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,346)->(t13,349,697)->(a13,700,815)->(t14,818,819)->(h42,822,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 347, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,347)->(t13,350,699)->(a13,702,817)->(t14,820,821)->(h42,824,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 348, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,348)->(t13,351,701)->(a13,704,820)->(t14,823,824)->(h42,827,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 349, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,349)->(t13,352,703)->(a13,706,822)->(t14,825,826)->(h42,829,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 350, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,350)->(t13,353,705)->(a13,708,824)->(t14,827,828)->(h42,831,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 351, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,351)->(t13,354,707)->(a13,710,827)->(t14,830,831)->(h42,834,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 352, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,352)->(t13,355,709)->(a13,712,829)->(t14,832,833)->(h42,836,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 353, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,353)->(t13,356,711)->(a13,714,831)->(t14,834,835)->(h42,838,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 354, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,354)->(t13,357,713)->(a13,716,833)->(t14,836,837)->(h42,840,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 355, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,355)->(t13,358,715)->(a13,718,836)->(t14,839,840)->(h42,843,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 356, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,356)->(t13,359,717)->(a13,720,838)->(t14,841,842)->(h42,845,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 357, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,357)->(t13,360,719)->(a13,722,841)->(t14,844,845)->(h42,848,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 358, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,358)->(t13,361,721)->(a13,724,843)->(t14,846,847)->(h42,850,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 359, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,359)->(t13,362,723)->(a13,726,845)->(t14,848,849)->(h42,852,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 360, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,360)->(t13,363,725)->(a13,728,848)->(t14,851,852)->(h42,855,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 361, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,361)->(t13,364,727)->(a13,730,850)->(t14,853,854)->(h42,857,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 362, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,362)->(t13,365,729)->(a13,732,852)->(t14,855,856)->(h42,859,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 363, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,363)->(t13,366,731)->(a13,734,855)->(t14,858,859)->(h42,862,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 364, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,364)->(t13,367,733)->(a13,736,857)->(t14,860,861)->(h42,864,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 365, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,365)->(t13,368,735)->(a13,738,859)->(t14,862,863)->(h42,866,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 366, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,366)->(t13,369,737)->(a13,740,862)->(t14,865,866)->(h42,869,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 367, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,367)->(t13,370,739)->(a13,742,864)->(t14,867,868)->(h42,871,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 368, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,368)->(t13,371,741)->(a13,744,866)->(t14,869,870)->(h42,873,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 369, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,369)->(t13,372,743)->(a13,746,868)->(t14,871,872)->(h42,875,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 370, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,370)->(t13,373,745)->(a13,748,871)->(t14,874,875)->(h42,878,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 371, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,371)->(t13,374,747)->(a13,750,873)->(t14,876,877)->(h42,880,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 372, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,372)->(t13,375,749)->(a13,752,876)->(t14,879,880)->(h42,883,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 373, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,373)->(t13,376,751)->(a13,754,878)->(t14,881,882)->(h42,885,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 374, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,374)->(t13,377,753)->(a13,756,880)->(t14,883,884)->(h42,887,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 375, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,375)->(t13,378,755)->(a13,758,883)->(t14,886,887)->(h42,890,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 376, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,376)->(t13,379,757)->(a13,760,885)->(t14,888,889)->(h42,892,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 377, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,377)->(t13,380,759)->(a13,762,887)->(t14,890,891)->(h42,894,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 378, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,378)->(t13,381,761)->(a13,764,890)->(t14,893,894)->(h42,897,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 379, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,379)->(t13,382,763)->(a13,766,892)->(t14,895,896)->(h42,899,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 380, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,380)->(t13,383,765)->(a13,768,894)->(t14,897,898)->(h42,901,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 381, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,381)->(t13,384,767)->(a13,770,897)->(t14,900,901)->(h42,904,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 382, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,382)->(t13,385,769)->(a13,772,899)->(t14,902,903)->(h42,906,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 383, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,383)->(t13,386,771)->(a13,774,901)->(t14,904,905)->(h42,908,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 384, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,384)->(t13,387,773)->(a13,776,903)->(t14,906,907)->(h42,910,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 385, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,385)->(t13,388,775)->(a13,778,906)->(t14,909,910)->(h42,913,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 386, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,386)->(t13,389,777)->(a13,780,908)->(t14,911,912)->(h42,915,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 387, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,387)->(t13,390,779)->(a13,782,911)->(t14,914,915)->(h42,918,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 388, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,388)->(t13,391,781)->(a13,784,913)->(t14,916,917)->(h42,920,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 389, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,389)->(t13,392,783)->(a13,786,915)->(t14,918,919)->(h42,922,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 390, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,390)->(t13,393,785)->(a13,788,918)->(t14,921,922)->(h42,925,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 391, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,391)->(t13,394,787)->(a13,790,920)->(t14,923,924)->(h42,927,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 392, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,392)->(t13,395,789)->(a13,792,922)->(t14,925,926)->(h42,929,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 393, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,393)->(t13,396,791)->(a13,794,925)->(t14,928,929)->(h42,932,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 394, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,394)->(t13,397,793)->(a13,796,927)->(t14,930,931)->(h42,934,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 395, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,395)->(t13,398,795)->(a13,798,929)->(t14,932,933)->(h42,936,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 396, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,396)->(t13,399,797)->(a13,800,932)->(t14,935,936)->(h42,939,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 397, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,397)->(t13,400,799)->(a13,802,934)->(t14,937,938)->(h42,941,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 398, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,398)->(t13,401,801)->(a13,804,936)->(t14,939,940)->(h42,943,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 399, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,399)->(t13,402,803)->(a13,806,938)->(t14,941,942)->(h42,945,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 400, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,400)->(t13,403,805)->(a13,808,941)->(t14,944,945)->(h42,948,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 401, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,401)->(t13,404,807)->(a13,810,943)->(t14,946,947)->(h42,950,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 402, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,402)->(t13,405,809)->(a13,812,946)->(t14,949,950)->(h42,953,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 403, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,403)->(t13,406,811)->(a13,814,948)->(t14,951,952)->(h42,955,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 404, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,404)->(t13,407,813)->(a13,816,950)->(t14,953,954)->(h42,957,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 405, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,405)->(t13,408,815)->(a13,818,953)->(t14,956,957)->(h42,960,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 406, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,406)->(t13,409,817)->(a13,820,955)->(t14,958,959)->(h42,962,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 407, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,407)->(t13,410,819)->(a13,822,957)->(t14,960,961)->(h42,964,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 408, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,408)->(t13,411,821)->(a13,824,960)->(t14,963,964)->(h42,967,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 409, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,409)->(t13,412,823)->(a13,826,962)->(t14,965,966)->(h42,969,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 410, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,410)->(t13,413,825)->(a13,828,964)->(t14,967,968)->(h42,971,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 411, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,411)->(t13,414,827)->(a13,830,967)->(t14,970,971)->(h42,974,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 412, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,412)->(t13,415,829)->(a13,832,969)->(t14,972,973)->(h42,976,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 413, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,413)->(t13,416,831)->(a13,834,971)->(t14,974,975)->(h42,978,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 414, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,414)->(t13,417,833)->(a13,836,973)->(t14,976,977)->(h42,980,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 415, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,415)->(t13,418,835)->(a13,838,976)->(t14,979,980)->(h42,983,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 416, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,416)->(t13,419,837)->(a13,840,978)->(t14,981,982)->(h42,985,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 417, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,417)->(t13,420,839)->(a13,842,981)->(t14,984,985)->(h42,988,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 418, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,418)->(t13,421,841)->(a13,844,983)->(t14,986,987)->(h42,990,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 419, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,419)->(t13,422,843)->(a13,846,985)->(t14,988,989)->(h42,992,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 420, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,420)->(t13,423,845)->(a13,848,988)->(t14,991,992)->(h42,995,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 421, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,421)->(t13,424,847)->(a13,850,990)->(t14,993,994)->(h42,997,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 422, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,422)->(t13,425,849)->(a13,852,992)->(t14,995,996)->(h42,999,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 423, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,423)->(t13,426,851)->(a13,854,995)->(t14,998,999)->(h42,1002,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 424, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,424)->(t13,427,853)->(a13,856,997)->(t14,1000,1001)->(h42,1004,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 425, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,425)->(t13,428,855)->(a13,858,999)->(t14,1002,1003)->(h42,1006,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 426, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,426)->(t13,429,857)->(a13,860,1002)->(t14,1005,1006)->(h42,1009,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 427, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,427)->(t13,430,859)->(a13,862,1004)->(t14,1007,1008)->(h42,1011,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 428, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,428)->(t13,431,861)->(a13,864,1006)->(t14,1009,1010)->(h42,1013,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 429, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,429)->(t13,432,863)->(a13,866,1008)->(t14,1011,1012)->(h42,1015,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 430, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,430)->(t13,433,865)->(a13,868,1011)->(t14,1014,1015)->(h42,1018,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 431, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,431)->(t13,434,867)->(a13,870,1013)->(t14,1016,1017)->(h42,1020,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 432, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,432)->(t13,435,869)->(a13,872,1016)->(t14,1019,1020)->(h42,1023,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 433, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,433)->(t13,436,871)->(a13,874,1018)->(t14,1021,1022)->(h42,1025,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 434, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,434)->(t13,437,873)->(a13,876,1020)->(t14,1023,1024)->(h42,1027,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 435, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,435)->(t13,438,875)->(a13,878,1023)->(t14,1026,1027)->(h42,1030,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 436, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,436)->(t13,439,877)->(a13,880,1025)->(t14,1028,1029)->(h42,1032,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 437, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,437)->(t13,440,879)->(a13,882,1027)->(t14,1030,1031)->(h42,1034,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 438, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,438)->(t13,441,881)->(a13,884,1030)->(t14,1033,1034)->(h42,1037,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 439, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,439)->(t13,442,883)->(a13,886,1032)->(t14,1035,1036)->(h42,1039,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 440, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,440)->(t13,443,885)->(a13,888,1034)->(t14,1037,1038)->(h42,1041,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 441, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,441)->(t13,444,887)->(a13,890,1037)->(t14,1040,1041)->(h42,1044,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 442, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,442)->(t13,445,889)->(a13,892,1039)->(t14,1042,1043)->(h42,1046,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 443, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,443)->(t13,446,891)->(a13,894,1041)->(t14,1044,1045)->(h42,1048,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 444, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,444)->(t13,447,893)->(a13,896,1043)->(t14,1046,1047)->(h42,1050,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 445, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,445)->(t13,448,895)->(a13,898,1046)->(t14,1049,1050)->(h42,1053,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 446, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,446)->(t13,449,897)->(a13,900,1048)->(t14,1051,1052)->(h42,1055,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 447, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,447)->(t13,450,899)->(a13,902,1051)->(t14,1054,1055)->(h42,1058,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 448, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,448)->(t13,451,901)->(a13,904,1053)->(t14,1056,1057)->(h42,1060,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 449, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,449)->(t13,452,903)->(a13,906,1055)->(t14,1058,1059)->(h42,1062,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 450, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,450)->(t13,453,905)->(a13,908,1058)->(t14,1061,1062)->(h42,1065,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 451, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,451)->(t13,454,907)->(a13,910,1060)->(t14,1063,1064)->(h42,1067,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 452, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,452)->(t13,455,909)->(a13,912,1062)->(t14,1065,1066)->(h42,1069,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 453, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,453)->(t13,456,911)->(a13,914,1065)->(t14,1068,1069)->(h42,1072,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 454, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,454)->(t13,457,913)->(a13,916,1067)->(t14,1070,1071)->(h42,1074,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 455, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,455)->(t13,458,915)->(a13,918,1069)->(t14,1072,1073)->(h42,1076,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 456, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,456)->(t13,459,917)->(a13,920,1072)->(t14,1075,1076)->(h42,1079,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 457, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,457)->(t13,460,919)->(a13,922,1074)->(t14,1077,1078)->(h42,1081,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 458, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,458)->(t13,461,921)->(a13,924,1076)->(t14,1079,1080)->(h42,1083,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 459, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,459)->(t13,462,923)->(a13,926,1078)->(t14,1081,1082)->(h42,1085,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 460, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,460)->(t13,463,925)->(a13,928,1081)->(t14,1084,1085)->(h42,1088,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 461, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,461)->(t13,464,927)->(a13,930,1083)->(t14,1086,1087)->(h42,1090,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 462, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,462)->(t13,465,929)->(a13,932,1086)->(t14,1089,1090)->(h42,1093,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 463, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,463)->(t13,466,931)->(a13,934,1088)->(t14,1091,1092)->(h42,1095,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 464, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,464)->(t13,467,933)->(a13,936,1090)->(t14,1093,1094)->(h42,1097,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 465, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,465)->(t13,468,935)->(a13,938,1093)->(t14,1096,1097)->(h42,1100,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 466, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,466)->(t13,469,937)->(a13,940,1095)->(t14,1098,1099)->(h42,1102,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 467, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,467)->(t13,470,939)->(a13,942,1097)->(t14,1100,1101)->(h42,1104,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 468, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,468)->(t13,471,941)->(a13,944,1100)->(t14,1103,1104)->(h42,1107,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 469, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,469)->(t13,472,943)->(a13,946,1102)->(t14,1105,1106)->(h42,1109,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 470, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,470)->(t13,473,945)->(a13,948,1104)->(t14,1107,1108)->(h42,1111,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 471, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,471)->(t13,474,947)->(a13,950,1107)->(t14,1110,1111)->(h42,1114,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 472, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,472)->(t13,475,949)->(a13,952,1109)->(t14,1112,1113)->(h42,1116,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 473, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,473)->(t13,476,951)->(a13,954,1111)->(t14,1114,1115)->(h42,1118,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 474, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,474)->(t13,477,953)->(a13,956,1113)->(t14,1116,1117)->(h42,1120,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 475, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,475)->(t13,478,955)->(a13,958,1116)->(t14,1119,1120)->(h42,1123,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 476, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,476)->(t13,479,957)->(a13,960,1118)->(t14,1121,1122)->(h42,1125,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 477, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,477)->(t13,480,959)->(a13,962,1121)->(t14,1124,1125)->(h42,1128,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 478, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,478)->(t13,481,961)->(a13,964,1123)->(t14,1126,1127)->(h42,1130,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 479, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,479)->(t13,482,963)->(a13,966,1125)->(t14,1128,1129)->(h42,1132,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 480, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,480)->(t13,483,965)->(a13,968,1128)->(t14,1131,1132)->(h42,1135,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 481, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,481)->(t13,484,967)->(a13,970,1130)->(t14,1133,1134)->(h42,1137,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 482, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,482)->(t13,485,969)->(a13,972,1132)->(t14,1135,1136)->(h42,1139,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 483, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,483)->(t13,486,971)->(a13,974,1135)->(t14,1138,1139)->(h42,1142,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 484, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,484)->(t13,487,973)->(a13,976,1137)->(t14,1140,1141)->(h42,1144,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 485, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,485)->(t13,488,975)->(a13,978,1139)->(t14,1142,1143)->(h42,1146,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 486, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,486)->(t13,489,977)->(a13,980,1142)->(t14,1145,1146)->(h42,1149,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 487, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,487)->(t13,490,979)->(a13,982,1144)->(t14,1147,1148)->(h42,1151,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 488, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,488)->(t13,491,981)->(a13,984,1146)->(t14,1149,1150)->(h42,1153,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 489, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,489)->(t13,492,983)->(a13,986,1148)->(t14,1151,1152)->(h42,1155,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 490, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,490)->(t13,493,985)->(a13,988,1151)->(t14,1154,1155)->(h42,1158,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 491, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,491)->(t13,494,987)->(a13,990,1153)->(t14,1156,1157)->(h42,1160,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 492, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,492)->(t13,495,989)->(a13,992,1156)->(t14,1159,1160)->(h42,1163,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 493, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,493)->(t13,496,991)->(a13,994,1158)->(t14,1161,1162)->(h42,1165,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 494, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,494)->(t13,497,993)->(a13,996,1160)->(t14,1163,1164)->(h42,1167,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 495, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,495)->(t13,498,995)->(a13,998,1163)->(t14,1166,1167)->(h42,1170,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 496, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,496)->(t13,499,997)->(a13,1000,1165)->(t14,1168,1169)->(h42,1172,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 497, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,497)->(t13,500,999)->(a13,1002,1167)->(t14,1170,1171)->(h42,1174,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 498, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,498)->(t13,501,1001)->(a13,1004,1170)->(t14,1173,1174)->(h42,1177,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 499, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,499)->(t13,502,1003)->(a13,1006,1172)->(t14,1175,1176)->(h42,1179,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 500, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,500)->(t13,503,1005)->(a13,1008,1174)->(t14,1177,1178)->(h42,1181,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 501, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,501)->(t13,504,1007)->(a13,1010,1177)->(t14,1180,1181)->(h42,1184,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 502, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,502)->(t13,505,1009)->(a13,1012,1179)->(t14,1182,1183)->(h42,1186,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 503, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,503)->(t13,506,1011)->(a13,1014,1181)->(t14,1184,1185)->(h42,1188,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 504, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,504)->(t13,507,1013)->(a13,1016,1183)->(t14,1186,1187)->(h42,1190,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 505, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,505)->(t13,508,1015)->(a13,1018,1186)->(t14,1189,1190)->(h42,1193,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 506, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,506)->(t13,509,1017)->(a13,1020,1188)->(t14,1191,1192)->(h42,1195,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 507, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,507)->(t13,510,1019)->(a13,1022,1191)->(t14,1194,1195)->(h42,1198,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 508, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,508)->(t13,511,1021)->(a13,1024,1193)->(t14,1196,1197)->(h42,1200,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 509, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,509)->(t13,512,1023)->(a13,1026,1195)->(t14,1198,1199)->(h42,1202,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 510, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,510)->(t13,513,1025)->(a13,1028,1198)->(t14,1201,1202)->(h42,1205,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 511, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,511)->(t13,514,1027)->(a13,1030,1200)->(t14,1203,1204)->(h42,1207,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 512, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,512)->(t13,515,1029)->(a13,1032,1202)->(t14,1205,1206)->(h42,1209,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 513, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,513)->(t13,516,1031)->(a13,1034,1205)->(t14,1208,1209)->(h42,1212,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 514, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,514)->(t13,517,1033)->(a13,1036,1207)->(t14,1210,1211)->(h42,1214,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 515, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,515)->(t13,518,1035)->(a13,1038,1209)->(t14,1212,1213)->(h42,1216,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 516, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,516)->(t13,519,1037)->(a13,1040,1212)->(t14,1215,1216)->(h42,1219,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 517, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,517)->(t13,520,1039)->(a13,1042,1214)->(t14,1217,1218)->(h42,1221,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 518, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,518)->(t13,521,1041)->(a13,1044,1216)->(t14,1219,1220)->(h42,1223,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 519, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,519)->(t13,522,1043)->(a13,1046,1218)->(t14,1221,1222)->(h42,1225,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 520, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,520)->(t13,523,1045)->(a13,1048,1221)->(t14,1224,1225)->(h42,1228,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 521, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,521)->(t13,524,1047)->(a13,1050,1223)->(t14,1226,1227)->(h42,1230,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 522, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,522)->(t13,525,1049)->(a13,1052,1226)->(t14,1229,1230)->(h42,1233,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 523, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,523)->(t13,526,1051)->(a13,1054,1228)->(t14,1231,1232)->(h42,1235,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 524, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,524)->(t13,527,1053)->(a13,1056,1230)->(t14,1233,1234)->(h42,1237,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 525, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,525)->(t13,528,1055)->(a13,1058,1233)->(t14,1236,1237)->(h42,1240,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 526, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,526)->(t13,529,1057)->(a13,1060,1235)->(t14,1238,1239)->(h42,1242,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 527, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,527)->(t13,530,1059)->(a13,1062,1237)->(t14,1240,1241)->(h42,1244,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 528, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,528)->(t13,531,1061)->(a13,1064,1240)->(t14,1243,1244)->(h42,1247,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 529, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,529)->(t13,532,1063)->(a13,1066,1242)->(t14,1245,1246)->(h42,1249,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 530, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,530)->(t13,533,1065)->(a13,1068,1244)->(t14,1247,1248)->(h42,1251,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 531, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,531)->(t13,534,1067)->(a13,1070,1247)->(t14,1250,1251)->(h42,1254,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 532, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,532)->(t13,535,1069)->(a13,1072,1249)->(t14,1252,1253)->(h42,1256,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 533, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,533)->(t13,536,1071)->(a13,1074,1251)->(t14,1254,1255)->(h42,1258,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 534, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,534)->(t13,537,1073)->(a13,1076,1253)->(t14,1256,1257)->(h42,1260,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 535, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,535)->(t13,538,1075)->(a13,1078,1256)->(t14,1259,1260)->(h42,1263,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 536, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,536)->(t13,539,1077)->(a13,1080,1258)->(t14,1261,1262)->(h42,1265,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 537, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,537)->(t13,540,1079)->(a13,1082,1261)->(t14,1264,1265)->(h42,1268,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 538, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,538)->(t13,541,1081)->(a13,1084,1263)->(t14,1266,1267)->(h42,1270,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 539, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,539)->(t13,542,1083)->(a13,1086,1265)->(t14,1268,1269)->(h42,1272,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 540, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,540)->(t13,543,1085)->(a13,1088,1268)->(t14,1271,1272)->(h42,1275,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 541, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,541)->(t13,544,1087)->(a13,1090,1270)->(t14,1273,1274)->(h42,1277,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 542, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,542)->(t13,545,1089)->(a13,1092,1272)->(t14,1275,1276)->(h42,1279,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 543, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,543)->(t13,546,1091)->(a13,1094,1275)->(t14,1278,1279)->(h42,1282,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 544, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,544)->(t13,547,1093)->(a13,1096,1277)->(t14,1280,1281)->(h42,1284,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 545, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,545)->(t13,548,1095)->(a13,1098,1279)->(t14,1282,1283)->(h42,1286,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 546, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,546)->(t13,549,1097)->(a13,1100,1282)->(t14,1285,1286)->(h42,1289,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 547, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,547)->(t13,550,1099)->(a13,1102,1284)->(t14,1287,1288)->(h42,1291,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 548, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,548)->(t13,551,1101)->(a13,1104,1286)->(t14,1289,1290)->(h42,1293,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 549, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,549)->(t13,552,1103)->(a13,1106,1288)->(t14,1291,1292)->(h42,1295,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 550, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,550)->(t13,553,1105)->(a13,1108,1291)->(t14,1294,1295)->(h42,1298,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 551, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,551)->(t13,554,1107)->(a13,1110,1293)->(t14,1296,1297)->(h42,1300,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 552, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,552)->(t13,555,1109)->(a13,1112,1296)->(t14,1299,1300)->(h42,1303,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 553, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,553)->(t13,556,1111)->(a13,1114,1298)->(t14,1301,1302)->(h42,1305,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 554, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,554)->(t13,557,1113)->(a13,1116,1300)->(t14,1303,1304)->(h42,1307,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 555, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,555)->(t13,558,1115)->(a13,1118,1303)->(t14,1306,1307)->(h42,1310,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 556, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,556)->(t13,559,1117)->(a13,1120,1305)->(t14,1308,1309)->(h42,1312,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 557, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,557)->(t13,560,1119)->(a13,1122,1307)->(t14,1310,1311)->(h42,1314,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 558, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,558)->(t13,561,1121)->(a13,1124,1310)->(t14,1313,1314)->(h42,1317,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 559, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,559)->(t13,562,1123)->(a13,1126,1312)->(t14,1315,1316)->(h42,1319,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 560, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,560)->(t13,563,1125)->(a13,1128,1314)->(t14,1317,1318)->(h42,1321,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 561, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,561)->(t13,564,1127)->(a13,1130,1317)->(t14,1320,1321)->(h42,1324,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 562, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,562)->(t13,565,1129)->(a13,1132,1319)->(t14,1322,1323)->(h42,1326,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 563, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,563)->(t13,566,1131)->(a13,1134,1321)->(t14,1324,1325)->(h42,1328,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 564, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,564)->(t13,567,1133)->(a13,1136,1323)->(t14,1326,1327)->(h42,1330,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 565, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,565)->(t13,568,1135)->(a13,1138,1326)->(t14,1329,1330)->(h42,1333,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 566, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,566)->(t13,569,1137)->(a13,1140,1328)->(t14,1331,1332)->(h42,1335,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 567, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,567)->(t13,570,1139)->(a13,1142,1331)->(t14,1334,1335)->(h42,1338,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 568, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,568)->(t13,571,1141)->(a13,1144,1333)->(t14,1336,1337)->(h42,1340,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 569, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,569)->(t13,572,1143)->(a13,1146,1335)->(t14,1338,1339)->(h42,1342,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 570, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,570)->(t13,573,1145)->(a13,1148,1338)->(t14,1341,1342)->(h42,1345,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 571, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,571)->(t13,574,1147)->(a13,1150,1340)->(t14,1343,1344)->(h42,1347,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 572, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,572)->(t13,575,1149)->(a13,1152,1342)->(t14,1345,1346)->(h42,1349,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 573, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,573)->(t13,576,1151)->(a13,1154,1345)->(t14,1348,1349)->(h42,1352,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 574, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,574)->(t13,577,1153)->(a13,1156,1347)->(t14,1350,1351)->(h42,1354,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 575, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,575)->(t13,578,1155)->(a13,1158,1349)->(t14,1352,1353)->(h42,1356,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 576, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,576)->(t13,579,1157)->(a13,1160,1352)->(t14,1355,1356)->(h42,1359,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 577, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,577)->(t13,580,1159)->(a13,1162,1354)->(t14,1357,1358)->(h42,1361,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 578, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,578)->(t13,581,1161)->(a13,1164,1356)->(t14,1359,1360)->(h42,1363,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 579, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,579)->(t13,582,1163)->(a13,1166,1358)->(t14,1361,1362)->(h42,1365,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 580, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,580)->(t13,583,1165)->(a13,1168,1361)->(t14,1364,1365)->(h42,1368,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 581, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,581)->(t13,584,1167)->(a13,1170,1363)->(t14,1366,1367)->(h42,1370,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 582, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,582)->(t13,585,1169)->(a13,1172,1366)->(t14,1369,1370)->(h42,1373,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 583, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,583)->(t13,586,1171)->(a13,1174,1368)->(t14,1371,1372)->(h42,1375,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 584, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,584)->(t13,587,1173)->(a13,1176,1370)->(t14,1373,1374)->(h42,1377,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 585, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,585)->(t13,588,1175)->(a13,1178,1373)->(t14,1376,1377)->(h42,1380,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 586, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,586)->(t13,589,1177)->(a13,1180,1375)->(t14,1378,1379)->(h42,1382,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 587, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,587)->(t13,590,1179)->(a13,1182,1377)->(t14,1380,1381)->(h42,1384,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 588, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,588)->(t13,591,1181)->(a13,1184,1380)->(t14,1383,1384)->(h42,1387,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 589, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,589)->(t13,592,1183)->(a13,1186,1382)->(t14,1385,1386)->(h42,1389,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 590, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,590)->(t13,593,1185)->(a13,1188,1384)->(t14,1387,1388)->(h42,1391,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 591, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,591)->(t13,594,1187)->(a13,1190,1387)->(t14,1390,1391)->(h42,1394,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 592, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,592)->(t13,595,1189)->(a13,1192,1389)->(t14,1392,1393)->(h42,1396,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 593, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,593)->(t13,596,1191)->(a13,1194,1391)->(t14,1394,1395)->(h42,1398,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 594, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,594)->(t13,597,1193)->(a13,1196,1393)->(t14,1396,1397)->(h42,1400,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 595, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,595)->(t13,598,1195)->(a13,1198,1396)->(t14,1399,1400)->(h42,1403,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 596, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,596)->(t13,599,1197)->(a13,1200,1398)->(t14,1401,1402)->(h42,1405,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 597, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,597)->(t13,600,1199)->(a13,1202,1401)->(t14,1404,1405)->(h42,1408,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 598, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,598)->(t13,601,1201)->(a13,1204,1403)->(t14,1406,1407)->(h42,1410,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 599, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,599)->(t13,602,1203)->(a13,1206,1405)->(t14,1408,1409)->(h42,1412,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 600, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,600)->(t13,603,1205)->(a13,1208,1408)->(t14,1411,1412)->(h42,1415,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 601, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,601)->(t13,604,1207)->(a13,1210,1410)->(t14,1413,1414)->(h42,1417,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 602, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,602)->(t13,605,1209)->(a13,1212,1412)->(t14,1415,1416)->(h42,1419,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 603, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,603)->(t13,606,1211)->(a13,1214,1415)->(t14,1418,1419)->(h42,1422,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 604, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,604)->(t13,607,1213)->(a13,1216,1417)->(t14,1420,1421)->(h42,1424,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 605, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,605)->(t13,608,1215)->(a13,1218,1419)->(t14,1422,1423)->(h42,1426,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 606, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,606)->(t13,609,1217)->(a13,1220,1422)->(t14,1425,1426)->(h42,1429,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 607, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,607)->(t13,610,1219)->(a13,1222,1424)->(t14,1427,1428)->(h42,1431,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 608, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,608)->(t13,611,1221)->(a13,1224,1426)->(t14,1429,1430)->(h42,1433,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 609, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,609)->(t13,612,1223)->(a13,1226,1428)->(t14,1431,1432)->(h42,1435,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 610, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,610)->(t13,613,1225)->(a13,1228,1431)->(t14,1434,1435)->(h42,1438,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 611, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,611)->(t13,614,1227)->(a13,1230,1433)->(t14,1436,1437)->(h42,1440,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 612, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,612)->(t13,615,1229)->(a13,1232,1436)->(t14,1439,1440)->(h42,1443,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 613, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,613)->(t13,616,1231)->(a13,1234,1438)->(t14,1441,1442)->(h42,1445,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 614, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,614)->(t13,617,1233)->(a13,1236,1440)->(t14,1443,1444)->(h42,1447,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 615, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,615)->(t13,618,1235)->(a13,1238,1443)->(t14,1446,1447)->(h42,1450,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 616, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,616)->(t13,619,1237)->(a13,1240,1445)->(t14,1448,1449)->(h42,1452,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 617, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,617)->(t13,620,1239)->(a13,1242,1447)->(t14,1450,1451)->(h42,1454,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 618, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,618)->(t13,621,1241)->(a13,1244,1450)->(t14,1453,1454)->(h42,1457,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 619, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,619)->(t13,622,1243)->(a13,1246,1452)->(t14,1455,1456)->(h42,1459,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 620, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,620)->(t13,623,1245)->(a13,1248,1454)->(t14,1457,1458)->(h42,1461,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 621, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,621)->(t13,624,1247)->(a13,1250,1457)->(t14,1460,1461)->(h42,1464,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 622, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,622)->(t13,625,1249)->(a13,1252,1459)->(t14,1462,1463)->(h42,1466,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 623, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,623)->(t13,626,1251)->(a13,1254,1461)->(t14,1464,1465)->(h42,1468,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 624, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,624)->(t13,627,1253)->(a13,1256,1463)->(t14,1466,1467)->(h42,1470,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 625, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,625)->(t13,628,1255)->(a13,1258,1466)->(t14,1469,1470)->(h42,1473,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 626, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,626)->(t13,629,1257)->(a13,1260,1468)->(t14,1471,1472)->(h42,1475,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 627, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,627)->(t13,630,1259)->(a13,1262,1471)->(t14,1474,1475)->(h42,1478,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 628, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,628)->(t13,631,1261)->(a13,1264,1473)->(t14,1476,1477)->(h42,1480,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 629, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,629)->(t13,632,1263)->(a13,1266,1475)->(t14,1478,1479)->(h42,1482,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 630, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,630)->(t13,633,1265)->(a13,1268,1478)->(t14,1481,1482)->(h42,1485,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 631, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,631)->(t13,634,1267)->(a13,1270,1480)->(t14,1483,1484)->(h42,1487,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 632, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,632)->(t13,635,1269)->(a13,1272,1482)->(t14,1485,1486)->(h42,1489,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 633, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,633)->(t13,636,1271)->(a13,1274,1485)->(t14,1488,1489)->(h42,1492,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 634, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,634)->(t13,637,1273)->(a13,1276,1487)->(t14,1490,1491)->(h42,1494,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 635, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,635)->(t13,638,1275)->(a13,1278,1489)->(t14,1492,1493)->(h42,1496,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 636, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,636)->(t13,639,1277)->(a13,1280,1492)->(t14,1495,1496)->(h42,1499,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 637, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,637)->(t13,640,1279)->(a13,1282,1494)->(t14,1497,1498)->(h42,1501,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 638, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,638)->(t13,641,1281)->(a13,1284,1496)->(t14,1499,1500)->(h42,1503,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 639, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,639)->(t13,642,1283)->(a13,1286,1498)->(t14,1501,1502)->(h42,1505,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 640, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,640)->(t13,643,1285)->(a13,1288,1501)->(t14,1504,1505)->(h42,1508,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 641, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,641)->(t13,644,1287)->(a13,1290,1503)->(t14,1506,1507)->(h42,1510,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 642, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,642)->(t13,645,1289)->(a13,1292,1506)->(t14,1509,1510)->(h42,1513,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 643, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,643)->(t13,646,1291)->(a13,1294,1508)->(t14,1511,1512)->(h42,1515,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 644, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,644)->(t13,647,1293)->(a13,1296,1510)->(t14,1513,1514)->(h42,1517,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 645, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,645)->(t13,648,1295)->(a13,1298,1513)->(t14,1516,1517)->(h42,1520,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 646, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,646)->(t13,649,1297)->(a13,1300,1515)->(t14,1518,1519)->(h42,1522,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 647, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,647)->(t13,650,1299)->(a13,1302,1517)->(t14,1520,1521)->(h42,1524,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 648, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,648)->(t13,651,1301)->(a13,1304,1520)->(t14,1523,1524)->(h42,1527,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 649, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,649)->(t13,652,1303)->(a13,1306,1522)->(t14,1525,1526)->(h42,1529,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 650, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,650)->(t13,653,1305)->(a13,1308,1524)->(t14,1527,1528)->(h42,1531,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 651, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,651)->(t13,654,1307)->(a13,1310,1527)->(t14,1530,1531)->(h42,1534,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 652, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,652)->(t13,655,1309)->(a13,1312,1529)->(t14,1532,1533)->(h42,1536,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 653, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,653)->(t13,656,1311)->(a13,1314,1531)->(t14,1534,1535)->(h42,1538,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 654, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,654)->(t13,657,1313)->(a13,1316,1533)->(t14,1536,1537)->(h42,1540,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 655, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,655)->(t13,658,1315)->(a13,1318,1536)->(t14,1539,1540)->(h42,1543,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 656, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,656)->(t13,659,1317)->(a13,1320,1538)->(t14,1541,1542)->(h42,1545,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 657, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,657)->(t13,660,1319)->(a13,1322,1541)->(t14,1544,1545)->(h42,1548,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 658, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,658)->(t13,661,1321)->(a13,1324,1543)->(t14,1546,1547)->(h42,1550,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 659, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,659)->(t13,662,1323)->(a13,1326,1545)->(t14,1548,1549)->(h42,1552,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 660, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,660)->(t13,663,1325)->(a13,1328,1548)->(t14,1551,1552)->(h42,1555,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 661, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,661)->(t13,664,1327)->(a13,1330,1550)->(t14,1553,1554)->(h42,1557,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 662, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,662)->(t13,665,1329)->(a13,1332,1552)->(t14,1555,1556)->(h42,1559,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 663, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,663)->(t13,666,1331)->(a13,1334,1555)->(t14,1558,1559)->(h42,1562,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 664, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,664)->(t13,667,1333)->(a13,1336,1557)->(t14,1560,1561)->(h42,1564,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 665, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,665)->(t13,668,1335)->(a13,1338,1559)->(t14,1562,1563)->(h42,1566,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 666, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,666)->(t13,669,1337)->(a13,1340,1562)->(t14,1565,1566)->(h42,1569,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 667, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,667)->(t13,670,1339)->(a13,1342,1564)->(t14,1567,1568)->(h42,1571,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 668, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,668)->(t13,671,1341)->(a13,1344,1566)->(t14,1569,1570)->(h42,1573,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 669, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,669)->(t13,672,1343)->(a13,1346,1568)->(t14,1571,1572)->(h42,1575,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 670, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,670)->(t13,673,1345)->(a13,1348,1571)->(t14,1574,1575)->(h42,1578,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 671, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,671)->(t13,674,1347)->(a13,1350,1573)->(t14,1576,1577)->(h42,1580,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 672, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,672)->(t13,675,1349)->(a13,1352,1576)->(t14,1579,1580)->(h42,1583,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 673, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,673)->(t13,676,1351)->(a13,1354,1578)->(t14,1581,1582)->(h42,1585,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 674, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,674)->(t13,677,1353)->(a13,1356,1580)->(t14,1583,1584)->(h42,1587,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 675, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,675)->(t13,678,1355)->(a13,1358,1583)->(t14,1586,1587)->(h42,1590,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 676, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,676)->(t13,679,1357)->(a13,1360,1585)->(t14,1588,1589)->(h42,1592,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 677, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,677)->(t13,680,1359)->(a13,1362,1587)->(t14,1590,1591)->(h42,1594,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 678, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,678)->(t13,681,1361)->(a13,1364,1590)->(t14,1593,1594)->(h42,1597,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 679, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,679)->(t13,682,1363)->(a13,1366,1592)->(t14,1595,1596)->(h42,1599,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 680, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,680)->(t13,683,1365)->(a13,1368,1594)->(t14,1597,1598)->(h42,1601,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 681, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,681)->(t13,684,1367)->(a13,1370,1597)->(t14,1600,1601)->(h42,1604,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 682, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,682)->(t13,685,1369)->(a13,1372,1599)->(t14,1602,1603)->(h42,1606,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 683, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,683)->(t13,686,1371)->(a13,1374,1601)->(t14,1604,1605)->(h42,1608,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 684, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,684)->(t13,687,1373)->(a13,1376,1603)->(t14,1606,1607)->(h42,1610,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 685, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,685)->(t13,688,1375)->(a13,1378,1606)->(t14,1609,1610)->(h42,1613,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 686, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,686)->(t13,689,1377)->(a13,1380,1608)->(t14,1611,1612)->(h42,1615,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 687, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,687)->(t13,690,1379)->(a13,1382,1611)->(t14,1614,1615)->(h42,1618,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 688, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,688)->(t13,691,1381)->(a13,1384,1613)->(t14,1616,1617)->(h42,1620,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 689, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,689)->(t13,692,1383)->(a13,1386,1615)->(t14,1618,1619)->(h42,1622,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 690, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,690)->(t13,693,1385)->(a13,1388,1618)->(t14,1621,1622)->(h42,1625,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 691, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,691)->(t13,694,1387)->(a13,1390,1620)->(t14,1623,1624)->(h42,1627,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 692, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,692)->(t13,695,1389)->(a13,1392,1622)->(t14,1625,1626)->(h42,1629,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 693, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,693)->(t13,696,1391)->(a13,1394,1625)->(t14,1628,1629)->(h42,1632,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 694, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,694)->(t13,697,1393)->(a13,1396,1627)->(t14,1630,1631)->(h42,1634,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 695, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,695)->(t13,698,1395)->(a13,1398,1629)->(t14,1632,1633)->(h42,1636,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 696, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,696)->(t13,699,1397)->(a13,1400,1632)->(t14,1635,1636)->(h42,1639,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 697, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,697)->(t13,700,1399)->(a13,1402,1634)->(t14,1637,1638)->(h42,1641,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 698, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,698)->(t13,701,1401)->(a13,1404,1636)->(t14,1639,1640)->(h42,1643,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 699, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,699)->(t13,702,1403)->(a13,1406,1638)->(t14,1641,1642)->(h42,1645,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 700, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,700)->(t13,703,1405)->(a13,1408,1641)->(t14,1644,1645)->(h42,1648,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 701, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,701)->(t13,704,1407)->(a13,1410,1643)->(t14,1646,1647)->(h42,1650,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 702, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,702)->(t13,705,1409)->(a13,1412,1646)->(t14,1649,1650)->(h42,1653,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 703, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,703)->(t13,706,1411)->(a13,1414,1648)->(t14,1651,1652)->(h42,1655,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 704, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,704)->(t13,707,1413)->(a13,1416,1650)->(t14,1653,1654)->(h42,1657,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 705, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,705)->(t13,708,1415)->(a13,1418,1653)->(t14,1656,1657)->(h42,1660,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 706, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,706)->(t13,709,1417)->(a13,1420,1655)->(t14,1658,1659)->(h42,1662,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 707, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,707)->(t13,710,1419)->(a13,1422,1657)->(t14,1660,1661)->(h42,1664,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 708, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,708)->(t13,711,1421)->(a13,1424,1660)->(t14,1663,1664)->(h42,1667,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 709, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,709)->(t13,712,1423)->(a13,1426,1662)->(t14,1665,1666)->(h42,1669,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 710, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,710)->(t13,713,1425)->(a13,1428,1664)->(t14,1667,1668)->(h42,1671,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 711, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,711)->(t13,714,1427)->(a13,1430,1667)->(t14,1670,1671)->(h42,1674,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 712, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,712)->(t13,715,1429)->(a13,1432,1669)->(t14,1672,1673)->(h42,1676,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 713, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,713)->(t13,716,1431)->(a13,1434,1671)->(t14,1674,1675)->(h42,1678,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 714, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,714)->(t13,717,1433)->(a13,1436,1673)->(t14,1676,1677)->(h42,1680,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 715, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,715)->(t13,718,1435)->(a13,1438,1676)->(t14,1679,1680)->(h42,1683,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 716, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,716)->(t13,719,1437)->(a13,1440,1678)->(t14,1681,1682)->(h42,1685,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 717, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,717)->(t13,720,1439)->(a13,1442,1681)->(t14,1684,1685)->(h42,1688,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 718, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,718)->(t13,721,1441)->(a13,1444,1683)->(t14,1686,1687)->(h42,1690,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 719, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,719)->(t13,722,1443)->(a13,1446,1685)->(t14,1688,1689)->(h42,1692,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 720, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,720)->(t13,723,1445)->(a13,1448,1688)->(t14,1691,1692)->(h42,1695,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 721, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,721)->(t13,724,1447)->(a13,1450,1690)->(t14,1693,1694)->(h42,1697,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 722, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,722)->(t13,725,1449)->(a13,1452,1692)->(t14,1695,1696)->(h42,1699,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 723, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,723)->(t13,726,1451)->(a13,1454,1695)->(t14,1698,1699)->(h42,1702,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 724, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,724)->(t13,727,1453)->(a13,1456,1697)->(t14,1700,1701)->(h42,1704,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 725, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,725)->(t13,728,1455)->(a13,1458,1699)->(t14,1702,1703)->(h42,1706,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 726, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,726)->(t13,729,1457)->(a13,1460,1702)->(t14,1705,1706)->(h42,1709,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 727, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,727)->(t13,730,1459)->(a13,1462,1704)->(t14,1707,1708)->(h42,1711,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 728, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,728)->(t13,731,1461)->(a13,1464,1706)->(t14,1709,1710)->(h42,1713,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 729, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,729)->(t13,732,1463)->(a13,1466,1708)->(t14,1711,1712)->(h42,1715,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 730, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,730)->(t13,733,1465)->(a13,1468,1711)->(t14,1714,1715)->(h42,1718,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 731, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,731)->(t13,734,1467)->(a13,1470,1713)->(t14,1716,1717)->(h42,1720,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 732, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,732)->(t13,735,1469)->(a13,1472,1716)->(t14,1719,1720)->(h42,1723,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 733, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,733)->(t13,736,1471)->(a13,1474,1718)->(t14,1721,1722)->(h42,1725,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 734, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,734)->(t13,737,1473)->(a13,1476,1720)->(t14,1723,1724)->(h42,1727,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 735, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,735)->(t13,738,1475)->(a13,1478,1723)->(t14,1726,1727)->(h42,1730,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 736, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,736)->(t13,739,1477)->(a13,1480,1725)->(t14,1728,1729)->(h42,1732,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 737, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,737)->(t13,740,1479)->(a13,1482,1727)->(t14,1730,1731)->(h42,1734,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 738, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,738)->(t13,741,1481)->(a13,1484,1730)->(t14,1733,1734)->(h42,1737,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 739, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,739)->(t13,742,1483)->(a13,1486,1732)->(t14,1735,1736)->(h42,1739,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 740, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,740)->(t13,743,1485)->(a13,1488,1734)->(t14,1737,1738)->(h42,1741,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 741, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,741)->(t13,744,1487)->(a13,1490,1737)->(t14,1740,1741)->(h42,1744,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 742, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,742)->(t13,745,1489)->(a13,1492,1739)->(t14,1742,1743)->(h42,1746,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 743, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,743)->(t13,746,1491)->(a13,1494,1741)->(t14,1744,1745)->(h42,1748,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 744, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,744)->(t13,747,1493)->(a13,1496,1743)->(t14,1746,1747)->(h42,1750,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 745, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,745)->(t13,748,1495)->(a13,1498,1746)->(t14,1749,1750)->(h42,1753,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 746, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,746)->(t13,749,1497)->(a13,1500,1748)->(t14,1751,1752)->(h42,1755,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 747, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,747)->(t13,750,1499)->(a13,1502,1751)->(t14,1754,1755)->(h42,1758,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 748, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,748)->(t13,751,1501)->(a13,1504,1753)->(t14,1756,1757)->(h42,1760,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 749, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,749)->(t13,752,1503)->(a13,1506,1755)->(t14,1758,1759)->(h42,1762,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 750, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,750)->(t13,753,1505)->(a13,1508,1758)->(t14,1761,1762)->(h42,1765,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 751, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,751)->(t13,754,1507)->(a13,1510,1760)->(t14,1763,1764)->(h42,1767,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 752, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,752)->(t13,755,1509)->(a13,1512,1762)->(t14,1765,1766)->(h42,1769,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 753, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,753)->(t13,756,1511)->(a13,1514,1765)->(t14,1768,1769)->(h42,1772,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 754, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,754)->(t13,757,1513)->(a13,1516,1766)->(t14,1769,1770)->(h42,1773,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 755, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,755)->(t13,758,1515)->(a13,1518,1767)->(t14,1770,1771)->(h42,1774,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 756, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,756)->(t13,759,1517)->(a13,1520,1768)->(t14,1771,1772)->(h42,1775,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 757, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,757)->(t13,760,1519)->(a13,1522,1769)->(t14,1772,1773)->(h42,1776,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 758, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,758)->(t13,761,1521)->(a13,1524,1770)->(t14,1773,1774)->(h42,1777,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 759, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,759)->(t13,762,1523)->(a13,1526,1771)->(t14,1774,1775)->(h42,1778,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 760, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,760)->(t13,763,1525)->(a13,1528,1772)->(t14,1775,1776)->(h42,1779,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 761, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,761)->(t13,764,1527)->(a13,1530,1773)->(t14,1776,1777)->(h42,1780,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 762, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,762)->(t13,765,1529)->(a13,1532,1774)->(t14,1777,1778)->(h42,1781,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 763, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,763)->(t13,766,1531)->(a13,1534,1775)->(t14,1778,1779)->(h42,1782,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 764, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,764)->(t13,767,1533)->(a13,1536,1776)->(t14,1779,1780)->(h42,1783,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 765, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,765)->(t13,768,1535)->(a13,1538,1777)->(t14,1780,1781)->(h42,1784,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 766, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,766)->(t13,769,1537)->(a13,1540,1778)->(t14,1781,1782)->(h42,1785,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 767, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,767)->(t13,770,1539)->(a13,1542,1779)->(t14,1782,1783)->(h42,1786,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 768, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,768)->(t13,771,1541)->(a13,1544,1780)->(t14,1783,1784)->(h42,1787,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 769, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,769)->(t13,772,1543)->(a13,1546,1781)->(t14,1784,1785)->(h42,1788,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 770, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,770)->(t13,773,1545)->(a13,1548,1782)->(t14,1785,1786)->(h42,1789,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 771, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,771)->(t13,774,1547)->(a13,1550,1783)->(t14,1786,1787)->(h42,1790,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 772, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,772)->(t13,775,1549)->(a13,1552,1784)->(t14,1787,1788)->(h42,1791,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 773, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,773)->(t13,776,1551)->(a13,1554,1785)->(t14,1788,1789)->(h42,1792,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 774, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,774)->(t13,777,1553)->(a13,1556,1786)->(t14,1789,1790)->(h42,1793,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 775, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,775)->(t13,778,1555)->(a13,1558,1787)->(t14,1790,1791)->(h42,1794,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 776, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,776)->(t13,779,1557)->(a13,1560,1788)->(t14,1791,1792)->(h42,1795,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 777, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,777)->(t13,780,1559)->(a13,1562,1789)->(t14,1792,1793)->(h42,1796,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 778, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,778)->(t13,781,1561)->(a13,1564,1790)->(t14,1793,1794)->(h42,1797,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 779, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,779)->(t13,782,1563)->(a13,1566,1791)->(t14,1794,1795)->(h42,1798,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 780, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,780)->(t13,783,1565)->(a13,1568,1792)->(t14,1795,1796)->(h42,1799,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 781, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,781)->(t13,784,1567)->(a13,1570,1793)->(t14,1796,1797)->(h42,1800,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 782, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,782)->(t13,785,1569)->(a13,1572,1794)->(t14,1797,1798)->(h42,1801,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 783, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,783)->(t13,786,1571)->(a13,1574,1795)->(t14,1798,1799)->(h42,1802,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 784, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,784)->(t13,787,1573)->(a13,1576,1796)->(t14,1799,1800)->(h42,1803,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 785, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,785)->(t13,788,1575)->(a13,1578,1797)->(t14,1800,1801)->(h42,1804,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 786, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,786)->(t13,789,1577)->(a13,1580,1798)->(t14,1801,1802)->(h42,1805,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 787, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,787)->(t13,790,1579)->(a13,1582,1799)->(t14,1802,1803)->(h42,1806,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 788, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,788)->(t13,791,1581)->(a13,1584,1800)->(t14,1803,1804)->(h42,1807,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 789, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,789)->(t13,792,1583)->(a13,1586,1801)->(t14,1804,1805)->(h42,1808,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 790, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,790)->(t13,793,1585)->(a13,1588,1802)->(t14,1805,1806)->(h42,1809,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 791, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,791)->(t13,794,1587)->(a13,1590,1803)->(t14,1806,1807)->(h42,1810,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 792, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,792)->(t13,795,1589)->(a13,1592,1804)->(t14,1807,1808)->(h42,1811,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 793, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,793)->(t13,796,1591)->(a13,1594,1805)->(t14,1808,1809)->(h42,1812,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 794, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,794)->(t13,797,1593)->(a13,1596,1806)->(t14,1809,1810)->(h42,1813,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 795, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,795)->(t13,798,1595)->(a13,1598,1807)->(t14,1810,1811)->(h42,1814,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 796, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,796)->(t13,799,1597)->(a13,1600,1808)->(t14,1811,1812)->(h42,1815,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 797, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,797)->(t13,800,1599)->(a13,1602,1809)->(t14,1812,1813)->(h42,1816,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 798, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,798)->(t13,801,1601)->(a13,1604,1810)->(t14,1813,1814)->(h42,1817,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 799, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,799)->(t13,802,1603)->(a13,1606,1811)->(t14,1814,1815)->(h42,1818,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 800, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,800)->(t13,803,1605)->(a13,1608,1812)->(t14,1815,1816)->(h42,1819,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 801, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,801)->(t13,804,1607)->(a13,1610,1813)->(t14,1816,1817)->(h42,1820,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 802, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,802)->(t13,805,1609)->(a13,1612,1814)->(t14,1817,1818)->(h42,1821,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 803, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,803)->(t13,806,1611)->(a13,1614,1815)->(t14,1818,1819)->(h42,1822,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 804, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,804)->(t13,807,1613)->(a13,1616,1816)->(t14,1819,1820)->(h42,1823,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 805, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,805)->(t13,808,1615)->(a13,1618,1817)->(t14,1820,1821)->(h42,1824,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 806, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,806)->(t13,809,1617)->(a13,1620,1818)->(t14,1821,1822)->(h42,1825,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 807, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,807)->(t13,810,1619)->(a13,1622,1819)->(t14,1822,1823)->(h42,1826,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 808, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,808)->(t13,811,1621)->(a13,1624,1820)->(t14,1823,1824)->(h42,1827,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 809, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,809)->(t13,812,1623)->(a13,1626,1821)->(t14,1824,1825)->(h42,1828,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 810, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,810)->(t13,813,1625)->(a13,1628,1822)->(t14,1825,1826)->(h42,1829,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 811, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,811)->(t13,814,1627)->(a13,1630,1823)->(t14,1826,1827)->(h42,1830,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 812, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,812)->(t13,815,1629)->(a13,1632,1824)->(t14,1827,1828)->(h42,1831,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 813, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,813)->(t13,816,1631)->(a13,1634,1825)->(t14,1828,1829)->(h42,1832,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 814, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,814)->(t13,817,1633)->(a13,1636,1826)->(t14,1829,1830)->(h42,1833,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 815, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,815)->(t13,818,1635)->(a13,1638,1827)->(t14,1830,1831)->(h42,1834,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 816, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,816)->(t13,819,1637)->(a13,1640,1828)->(t14,1831,1832)->(h42,1835,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 817, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,817)->(t13,820,1639)->(a13,1642,1829)->(t14,1832,1833)->(h42,1836,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 818, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,818)->(t13,821,1641)->(a13,1644,1830)->(t14,1833,1834)->(h42,1837,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 819, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,819)->(t13,822,1643)->(a13,1646,1831)->(t14,1834,1835)->(h42,1838,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 820, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,820)->(t13,823,1645)->(a13,1648,1832)->(t14,1835,1836)->(h42,1839,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 821, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,821)->(t13,824,1647)->(a13,1650,1833)->(t14,1836,1837)->(h42,1840,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 822, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,822)->(t13,825,1649)->(a13,1652,1834)->(t14,1837,1838)->(h42,1841,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 823, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,823)->(t13,826,1651)->(a13,1654,1835)->(t14,1838,1839)->(h42,1842,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 824, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,824)->(t13,827,1653)->(a13,1656,1836)->(t14,1839,1840)->(h42,1843,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 825, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,825)->(t13,828,1655)->(a13,1658,1837)->(t14,1840,1841)->(h42,1844,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 826, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,826)->(t13,829,1657)->(a13,1660,1838)->(t14,1841,1842)->(h42,1845,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 827, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,827)->(t13,830,1659)->(a13,1662,1839)->(t14,1842,1843)->(h42,1846,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 828, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,828)->(t13,831,1661)->(a13,1664,1840)->(t14,1843,1844)->(h42,1847,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 829, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,829)->(t13,832,1663)->(a13,1666,1841)->(t14,1844,1845)->(h42,1848,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 830, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,830)->(t13,833,1665)->(a13,1668,1842)->(t14,1845,1846)->(h42,1849,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 831, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,831)->(t13,834,1667)->(a13,1670,1843)->(t14,1846,1847)->(h42,1850,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 832, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,832)->(t13,835,1669)->(a13,1672,1844)->(t14,1847,1848)->(h42,1851,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 833, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,833)->(t13,836,1671)->(a13,1674,1845)->(t14,1848,1849)->(h42,1852,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 834, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,834)->(t13,837,1673)->(a13,1676,1846)->(t14,1849,1850)->(h42,1853,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 835, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,835)->(t13,838,1675)->(a13,1678,1847)->(t14,1850,1851)->(h42,1854,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 836, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,836)->(t13,839,1677)->(a13,1680,1848)->(t14,1851,1852)->(h42,1855,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 837, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,837)->(t13,840,1679)->(a13,1682,1849)->(t14,1852,1853)->(h42,1856,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 838, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,838)->(t13,841,1681)->(a13,1684,1850)->(t14,1853,1854)->(h42,1857,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 839, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,839)->(t13,842,1683)->(a13,1686,1851)->(t14,1854,1855)->(h42,1858,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 840, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,840)->(t13,843,1685)->(a13,1688,1852)->(t14,1855,1856)->(h42,1859,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 841, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,841)->(t13,844,1687)->(a13,1690,1853)->(t14,1856,1857)->(h42,1860,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 842, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,842)->(t13,845,1689)->(a13,1692,1854)->(t14,1857,1858)->(h42,1861,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 843, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,843)->(t13,846,1691)->(a13,1694,1855)->(t14,1858,1859)->(h42,1862,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 844, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,844)->(t13,847,1693)->(a13,1696,1856)->(t14,1859,1860)->(h42,1863,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 845, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,845)->(t13,848,1695)->(a13,1698,1857)->(t14,1860,1861)->(h42,1864,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 846, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,846)->(t13,849,1697)->(a13,1700,1858)->(t14,1861,1862)->(h42,1865,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 847, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,847)->(t13,850,1699)->(a13,1702,1859)->(t14,1862,1863)->(h42,1866,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 848, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,848)->(t13,851,1701)->(a13,1704,1860)->(t14,1863,1864)->(h42,1867,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 849, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,849)->(t13,852,1703)->(a13,1706,1861)->(t14,1864,1865)->(h42,1868,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 850, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,850)->(t13,853,1705)->(a13,1708,1862)->(t14,1865,1866)->(h42,1869,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 851, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,851)->(t13,854,1707)->(a13,1710,1863)->(t14,1866,1867)->(h42,1870,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 852, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,852)->(t13,855,1709)->(a13,1712,1864)->(t14,1867,1868)->(h42,1871,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 853, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,853)->(t13,856,1711)->(a13,1714,1865)->(t14,1868,1869)->(h42,1872,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 854, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,854)->(t13,857,1713)->(a13,1716,1866)->(t14,1869,1870)->(h42,1873,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 855, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,855)->(t13,858,1715)->(a13,1718,1867)->(t14,1870,1871)->(h42,1874,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 856, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,856)->(t13,859,1717)->(a13,1720,1868)->(t14,1871,1872)->(h42,1875,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 857, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,857)->(t13,860,1719)->(a13,1722,1869)->(t14,1872,1873)->(h42,1876,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 858, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,858)->(t13,861,1721)->(a13,1724,1870)->(t14,1873,1874)->(h42,1877,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 859, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,859)->(t13,862,1723)->(a13,1726,1871)->(t14,1874,1875)->(h42,1878,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 860, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,860)->(t13,863,1725)->(a13,1728,1872)->(t14,1875,1876)->(h42,1879,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 861, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,861)->(t13,864,1727)->(a13,1730,1873)->(t14,1876,1877)->(h42,1880,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 862, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,862)->(t13,865,1729)->(a13,1732,1874)->(t14,1877,1878)->(h42,1881,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 863, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,863)->(t13,866,1731)->(a13,1734,1875)->(t14,1878,1879)->(h42,1882,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 864, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,864)->(t13,867,1733)->(a13,1736,1876)->(t14,1879,1880)->(h42,1883,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 865, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,865)->(t13,868,1735)->(a13,1738,1877)->(t14,1880,1881)->(h42,1884,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 866, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,866)->(t13,869,1737)->(a13,1740,1878)->(t14,1881,1882)->(h42,1885,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 867, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,867)->(t13,870,1739)->(a13,1742,1879)->(t14,1882,1883)->(h42,1886,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 868, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,868)->(t13,871,1741)->(a13,1744,1880)->(t14,1883,1884)->(h42,1887,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 869, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,869)->(t13,872,1743)->(a13,1746,1881)->(t14,1884,1885)->(h42,1888,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 870, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,870)->(t13,873,1745)->(a13,1748,1882)->(t14,1885,1886)->(h42,1889,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 871, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,871)->(t13,874,1747)->(a13,1750,1883)->(t14,1886,1887)->(h42,1890,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 872, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,872)->(t13,875,1749)->(a13,1752,1884)->(t14,1887,1888)->(h42,1891,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 873, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,873)->(t13,876,1751)->(a13,1754,1885)->(t14,1888,1889)->(h42,1892,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 874, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,874)->(t13,877,1753)->(a13,1756,1886)->(t14,1889,1890)->(h42,1893,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 875, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,875)->(t13,878,1755)->(a13,1758,1887)->(t14,1890,1891)->(h42,1894,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 876, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,876)->(t13,879,1757)->(a13,1760,1888)->(t14,1891,1892)->(h42,1895,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 877, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,877)->(t13,880,1759)->(a13,1762,1889)->(t14,1892,1893)->(h42,1896,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 878, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,878)->(t13,881,1761)->(a13,1764,1890)->(t14,1893,1894)->(h42,1897,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 879, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,879)->(t13,882,1763)->(a13,1766,1891)->(t14,1894,1895)->(h42,1898,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 880, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,880)->(t13,883,1765)->(a13,1768,1892)->(t14,1895,1896)->(h42,1899,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 881, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,881)->(t13,884,1767)->(a13,1770,1893)->(t14,1896,1897)->(h42,1900,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 882, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,882)->(t13,885,1769)->(a13,1772,1894)->(t14,1897,1898)->(h42,1901,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 883, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,883)->(t13,886,1771)->(a13,1774,1895)->(t14,1898,1899)->(h42,1902,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 884, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,884)->(t13,887,1773)->(a13,1776,1896)->(t14,1899,1900)->(h42,1903,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 885, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,885)->(t13,888,1775)->(a13,1778,1897)->(t14,1900,1901)->(h42,1904,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 886, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,886)->(t13,889,1777)->(a13,1780,1898)->(t14,1901,1902)->(h42,1905,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 887, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,887)->(t13,890,1779)->(a13,1782,1899)->(t14,1902,1903)->(h42,1906,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 888, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,888)->(t13,891,1781)->(a13,1784,1900)->(t14,1903,1904)->(h42,1907,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 889, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,889)->(t13,892,1783)->(a13,1786,1901)->(t14,1904,1905)->(h42,1908,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 890, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,890)->(t13,893,1785)->(a13,1788,1902)->(t14,1905,1906)->(h42,1909,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 891, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,891)->(t13,894,1787)->(a13,1790,1903)->(t14,1906,1907)->(h42,1910,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 892, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,892)->(t13,895,1789)->(a13,1792,1904)->(t14,1907,1908)->(h42,1911,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 893, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,893)->(t13,896,1791)->(a13,1794,1905)->(t14,1908,1909)->(h42,1912,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 894, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,894)->(t13,897,1793)->(a13,1796,1906)->(t14,1909,1910)->(h42,1913,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 895, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,895)->(t13,898,1795)->(a13,1798,1907)->(t14,1910,1911)->(h42,1914,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 896, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,896)->(t13,899,1797)->(a13,1800,1908)->(t14,1911,1912)->(h42,1915,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 897, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,897)->(t13,900,1799)->(a13,1802,1909)->(t14,1912,1913)->(h42,1916,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 898, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,898)->(t13,901,1801)->(a13,1804,1910)->(t14,1913,1914)->(h42,1917,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 899, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,899)->(t13,902,1803)->(a13,1806,1911)->(t14,1914,1915)->(h42,1918,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 900, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,900)->(t13,903,1805)->(a13,1808,1912)->(t14,1915,1916)->(h42,1919,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 901, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,901)->(t13,904,1807)->(a13,1810,1913)->(t14,1916,1917)->(h42,1920,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 902, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,902)->(t13,905,1809)->(a13,1812,1914)->(t14,1917,1918)->(h42,1921,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 903, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,903)->(t13,906,1811)->(a13,1814,1915)->(t14,1918,1919)->(h42,1922,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 904, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,904)->(t13,907,1813)->(a13,1816,1916)->(t14,1919,1920)->(h42,1923,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 905, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,905)->(t13,908,1815)->(a13,1818,1917)->(t14,1920,1921)->(h42,1924,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 906, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,906)->(t13,909,1817)->(a13,1820,1918)->(t14,1921,1922)->(h42,1925,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 907, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,907)->(t13,910,1819)->(a13,1822,1919)->(t14,1922,1923)->(h42,1926,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 908, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,908)->(t13,911,1821)->(a13,1824,1920)->(t14,1923,1924)->(h42,1927,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 909, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,909)->(t13,912,1823)->(a13,1826,1921)->(t14,1924,1925)->(h42,1928,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 910, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,910)->(t13,913,1825)->(a13,1828,1922)->(t14,1925,1926)->(h42,1929,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 911, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,911)->(t13,914,1827)->(a13,1830,1923)->(t14,1926,1927)->(h42,1930,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 912, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,912)->(t13,915,1829)->(a13,1832,1924)->(t14,1927,1928)->(h42,1931,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 913, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,913)->(t13,916,1831)->(a13,1834,1925)->(t14,1928,1929)->(h42,1932,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 914, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,914)->(t13,917,1833)->(a13,1836,1926)->(t14,1929,1930)->(h42,1933,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 915, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,915)->(t13,918,1835)->(a13,1838,1927)->(t14,1930,1931)->(h42,1934,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 916, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,916)->(t13,919,1837)->(a13,1840,1928)->(t14,1931,1932)->(h42,1935,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 917, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,917)->(t13,920,1839)->(a13,1842,1929)->(t14,1932,1933)->(h42,1936,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 918, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,918)->(t13,921,1841)->(a13,1844,1930)->(t14,1933,1934)->(h42,1937,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 919, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,919)->(t13,922,1843)->(a13,1846,1931)->(t14,1934,1935)->(h42,1938,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 920, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,920)->(t13,923,1845)->(a13,1848,1932)->(t14,1935,1936)->(h42,1939,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 921, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,921)->(t13,924,1847)->(a13,1850,1933)->(t14,1936,1937)->(h42,1940,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 922, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,922)->(t13,925,1849)->(a13,1852,1934)->(t14,1937,1938)->(h42,1941,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 923, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,923)->(t13,926,1851)->(a13,1854,1935)->(t14,1938,1939)->(h42,1942,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 924, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,924)->(t13,927,1853)->(a13,1856,1936)->(t14,1939,1940)->(h42,1943,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 925, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,925)->(t13,928,1855)->(a13,1858,1937)->(t14,1940,1941)->(h42,1944,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 926, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,926)->(t13,929,1857)->(a13,1860,1938)->(t14,1941,1942)->(h42,1945,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 927, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,927)->(t13,930,1859)->(a13,1862,1939)->(t14,1942,1943)->(h42,1946,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 928, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,928)->(t13,931,1861)->(a13,1864,1940)->(t14,1943,1944)->(h42,1947,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 929, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,929)->(t13,932,1863)->(a13,1866,1941)->(t14,1944,1945)->(h42,1948,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 930, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,930)->(t13,933,1865)->(a13,1868,1942)->(t14,1945,1946)->(h42,1949,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 931, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,931)->(t13,934,1867)->(a13,1870,1943)->(t14,1946,1947)->(h42,1950,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 932, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,932)->(t13,935,1869)->(a13,1872,1944)->(t14,1947,1948)->(h42,1951,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 933, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,933)->(t13,936,1871)->(a13,1874,1945)->(t14,1948,1949)->(h42,1952,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 934, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,934)->(t13,937,1873)->(a13,1876,1946)->(t14,1949,1950)->(h42,1953,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 935, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,935)->(t13,938,1875)->(a13,1878,1947)->(t14,1950,1951)->(h42,1954,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 936, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,936)->(t13,939,1877)->(a13,1880,1948)->(t14,1951,1952)->(h42,1955,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 937, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,937)->(t13,940,1879)->(a13,1882,1949)->(t14,1952,1953)->(h42,1956,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 938, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,938)->(t13,941,1881)->(a13,1884,1950)->(t14,1953,1954)->(h42,1957,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 939, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,939)->(t13,942,1883)->(a13,1886,1951)->(t14,1954,1955)->(h42,1958,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 940, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,940)->(t13,943,1885)->(a13,1888,1952)->(t14,1955,1956)->(h42,1959,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 941, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,941)->(t13,944,1887)->(a13,1890,1953)->(t14,1956,1957)->(h42,1960,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 942, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,942)->(t13,945,1889)->(a13,1892,1954)->(t14,1957,1958)->(h42,1961,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 943, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,943)->(t13,946,1891)->(a13,1894,1955)->(t14,1958,1959)->(h42,1962,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 944, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,944)->(t13,947,1893)->(a13,1896,1956)->(t14,1959,1960)->(h42,1963,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 945, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,945)->(t13,948,1895)->(a13,1898,1957)->(t14,1960,1961)->(h42,1964,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 946, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,946)->(t13,949,1897)->(a13,1900,1958)->(t14,1961,1962)->(h42,1965,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 947, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,947)->(t13,950,1899)->(a13,1902,1959)->(t14,1962,1963)->(h42,1966,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 948, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,948)->(t13,951,1901)->(a13,1904,1960)->(t14,1963,1964)->(h42,1967,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 949, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,949)->(t13,952,1903)->(a13,1906,1961)->(t14,1964,1965)->(h42,1968,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 950, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,950)->(t13,953,1905)->(a13,1908,1962)->(t14,1965,1966)->(h42,1969,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 951, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,951)->(t13,954,1907)->(a13,1910,1963)->(t14,1966,1967)->(h42,1970,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 952, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,952)->(t13,955,1909)->(a13,1912,1964)->(t14,1967,1968)->(h42,1971,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 953, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,953)->(t13,956,1911)->(a13,1914,1965)->(t14,1968,1969)->(h42,1972,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 954, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,954)->(t13,957,1913)->(a13,1916,1966)->(t14,1969,1970)->(h42,1973,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 955, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,955)->(t13,958,1915)->(a13,1918,1967)->(t14,1970,1971)->(h42,1974,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 956, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,956)->(t13,959,1917)->(a13,1920,1968)->(t14,1971,1972)->(h42,1975,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 957, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,957)->(t13,960,1919)->(a13,1922,1969)->(t14,1972,1973)->(h42,1976,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 958, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,958)->(t13,961,1921)->(a13,1924,1970)->(t14,1973,1974)->(h42,1977,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 959, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,959)->(t13,962,1923)->(a13,1926,1971)->(t14,1974,1975)->(h42,1978,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 960, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,960)->(t13,963,1925)->(a13,1928,1972)->(t14,1975,1976)->(h42,1979,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 961, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,961)->(t13,964,1927)->(a13,1930,1973)->(t14,1976,1977)->(h42,1980,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 962, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,962)->(t13,965,1929)->(a13,1932,1974)->(t14,1977,1978)->(h42,1981,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 963, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,963)->(t13,966,1931)->(a13,1934,1975)->(t14,1978,1979)->(h42,1982,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 964, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,964)->(t13,967,1933)->(a13,1936,1976)->(t14,1979,1980)->(h42,1983,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 965, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,965)->(t13,968,1935)->(a13,1938,1977)->(t14,1980,1981)->(h42,1984,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 966, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,966)->(t13,969,1937)->(a13,1940,1978)->(t14,1981,1982)->(h42,1985,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 967, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,967)->(t13,970,1939)->(a13,1942,1979)->(t14,1982,1983)->(h42,1986,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 968, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,968)->(t13,971,1941)->(a13,1944,1980)->(t14,1983,1984)->(h42,1987,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 969, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,969)->(t13,972,1943)->(a13,1946,1981)->(t14,1984,1985)->(h42,1988,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 970, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,970)->(t13,973,1945)->(a13,1948,1982)->(t14,1985,1986)->(h42,1989,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 971, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,971)->(t13,974,1947)->(a13,1950,1983)->(t14,1986,1987)->(h42,1990,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 972, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,972)->(t13,975,1949)->(a13,1952,1984)->(t14,1987,1988)->(h42,1991,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 973, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,973)->(t13,976,1951)->(a13,1954,1985)->(t14,1988,1989)->(h42,1992,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 974, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,974)->(t13,977,1953)->(a13,1956,1986)->(t14,1989,1990)->(h42,1993,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 975, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,975)->(t13,978,1955)->(a13,1958,1987)->(t14,1990,1991)->(h42,1994,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 976, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,976)->(t13,979,1957)->(a13,1960,1988)->(t14,1991,1992)->(h42,1995,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 977, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,977)->(t13,980,1959)->(a13,1962,1989)->(t14,1992,1993)->(h42,1996,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 978, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,978)->(t13,981,1961)->(a13,1964,1990)->(t14,1993,1994)->(h42,1997,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 979, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,979)->(t13,982,1963)->(a13,1966,1991)->(t14,1994,1995)->(h42,1998,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 980, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,980)->(t13,983,1965)->(a13,1968,1992)->(t14,1995,1996)->(h42,1999,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 981, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,981)->(t13,984,1967)->(a13,1970,1993)->(t14,1996,1997)->(h42,2000,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 982, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,982)->(t13,985,1969)->(a13,1972,1994)->(t14,1997,1998)->(h42,2001,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 983, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,983)->(t13,986,1971)->(a13,1974,1995)->(t14,1998,1999)->(h42,2002,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 984, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,984)->(t13,987,1973)->(a13,1976,1996)->(t14,1999,2000)->(h42,2003,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 985, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,985)->(t13,988,1975)->(a13,1978,1997)->(t14,2000,2001)->(h42,2004,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 986, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,986)->(t13,989,1977)->(a13,1980,1998)->(t14,2001,2002)->(h42,2005,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 987, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,987)->(t13,990,1979)->(a13,1982,1999)->(t14,2002,2003)->(h42,2006,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 988, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,988)->(t13,991,1981)->(a13,1984,2000)->(t14,2003,2004)->(h42,2007,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 989, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,989)->(t13,992,1983)->(a13,1986,2001)->(t14,2004,2005)->(h42,2008,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 990, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,990)->(t13,993,1985)->(a13,1988,2002)->(t14,2005,2006)->(h42,2009,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 991, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,991)->(t13,994,1987)->(a13,1990,2003)->(t14,2006,2007)->(h42,2010,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 992, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,992)->(t13,995,1989)->(a13,1992,2004)->(t14,2007,2008)->(h42,2011,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 993, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,993)->(t13,996,1991)->(a13,1994,2005)->(t14,2008,2009)->(h42,2012,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 994, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,994)->(t13,997,1993)->(a13,1996,2006)->(t14,2009,2010)->(h42,2013,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 995, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,995)->(t13,998,1995)->(a13,1998,2007)->(t14,2010,2011)->(h42,2014,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 996, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,996)->(t13,999,1997)->(a13,2000,2008)->(t14,2011,2012)->(h42,2015,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 997, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,997)->(t13,1000,1999)->(a13,2002,2009)->(t14,2012,2013)->(h42,2016,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 998, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,998)->(t13,1001,2001)->(a13,2004,2010)->(t14,2013,2014)->(h42,2017,-)
+
+src: h38, dst: h42, sport: 1861, dport: 2230, seqNum: 999, ackNum: 0, ackFlag: 0, ecnFlag: 0, route: (h38,-,999)->(t13,1002,2003)->(a13,2006,2011)->(t14,2014,2015)->(h42,2018,-)
+

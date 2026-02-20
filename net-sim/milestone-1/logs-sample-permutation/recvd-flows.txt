@@ -1,0 +1,108 @@
+30, src: h32, dst: h30, sport: 3961, dport: 8491, flowsize: 1000, starttime: 0, finishtime: 1014, fct: 1014, recvtput: 98.62 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+15, src: h35, dst: h25, sport: 7823, dport: 7331, flowsize: 1000, starttime: 0, finishtime: 1022, fct: 1022, recvtput: 97.85 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+3, src: h26, dst: h8, sport: 4608, dport: 5633, flowsize: 1000, starttime: 0, finishtime: 1355, fct: 1355, recvtput: 73.8 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+18, src: h15, dst: h10, sport: 7773, dport: 6831, flowsize: 1000, starttime: 0, finishtime: 1674, fct: 1674, recvtput: 59.74 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+36, src: h5, dst: h40, sport: 8140, dport: 1149, flowsize: 1000, starttime: 0, finishtime: 1771, fct: 1771, recvtput: 56.47 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+23, src: h7, dst: h2, sport: 2643, dport: 6211, flowsize: 1000, starttime: 0, finishtime: 2013, fct: 2013, recvtput: 49.68 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+53, src: h1, dst: h6, sport: 8233, dport: 5288, flowsize: 1000, starttime: 0, finishtime: 2013, fct: 2013, recvtput: 49.68 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+32, src: h47, dst: h49, sport: 6162, dport: 8639, flowsize: 1000, starttime: 0, finishtime: 2013, fct: 2013, recvtput: 49.68 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+21, src: h43, dst: h11, sport: 2813, dport: 2306, flowsize: 1000, starttime: 0, finishtime: 2014, fct: 2014, recvtput: 49.65 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+28, src: h24, dst: h19, sport: 1450, dport: 5042, flowsize: 1000, starttime: 0, finishtime: 2014, fct: 2014, recvtput: 49.65 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+13, src: h38, dst: h42, sport: 1861, dport: 2230, flowsize: 1000, starttime: 0, finishtime: 2018, fct: 2018, recvtput: 49.55 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+43, src: h20, dst: h34, sport: 7313, dport: 2661, flowsize: 1000, starttime: 0, finishtime: 2021, fct: 2021, recvtput: 49.48 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+40, src: h17, dst: h39, sport: 2069, dport: 7597, flowsize: 1000, starttime: 0, finishtime: 2022, fct: 2022, recvtput: 49.46 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+51, src: h37, dst: h52, sport: 1513, dport: 5868, flowsize: 1000, starttime: 0, finishtime: 2022, fct: 2022, recvtput: 49.46 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+22, src: h11, dst: h7, sport: 3673, dport: 1108, flowsize: 1000, starttime: 0, finishtime: 2221, fct: 2221, recvtput: 45.02 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+35, src: h51, dst: h5, sport: 4343, dport: 3461, flowsize: 1000, starttime: 0, finishtime: 2222, fct: 2222, recvtput: 45.0 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+45, src: h9, dst: h31, sport: 6451, dport: 6979, flowsize: 1000, starttime: 0, finishtime: 2222, fct: 2222, recvtput: 45.0 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+38, src: h3, dst: h53, sport: 1382, dport: 3303, flowsize: 1000, starttime: 0, finishtime: 2603, fct: 2603, recvtput: 38.42 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+8, src: h23, dst: h12, sport: 1586, dport: 3381, flowsize: 1000, starttime: 0, finishtime: 2754, fct: 2754, recvtput: 36.31 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+52, src: h52, dst: h1, sport: 4633, dport: 2487, flowsize: 1000, starttime: 0, finishtime: 3020, fct: 3020, recvtput: 33.11 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+50, src: h28, dst: h37, sport: 6132, dport: 1238, flowsize: 1000, starttime: 0, finishtime: 3020, fct: 3020, recvtput: 33.11 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+37, src: h40, dst: h3, sport: 2261, dport: 1798, flowsize: 1000, starttime: 0, finishtime: 3021, fct: 3021, recvtput: 33.1 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+11, src: h48, dst: h16, sport: 7519, dport: 8910, flowsize: 1000, starttime: 0, finishtime: 3021, fct: 3021, recvtput: 33.1 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+25, src: h29, dst: h21, sport: 8948, dport: 8969, flowsize: 1000, starttime: 0, finishtime: 3021, fct: 3021, recvtput: 33.1 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+41, src: h39, dst: h46, sport: 6689, dport: 1444, flowsize: 1000, starttime: 0, finishtime: 3021, fct: 3021, recvtput: 33.1 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+44, src: h34, dst: h9, sport: 4949, dport: 2763, flowsize: 1000, starttime: 0, finishtime: 3022, fct: 3022, recvtput: 33.09 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+48, src: h54, dst: h41, sport: 7371, dport: 5717, flowsize: 1000, starttime: 0, finishtime: 3023, fct: 3023, recvtput: 33.08 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+49, src: h41, dst: h28, sport: 7703, dport: 8937, flowsize: 1000, starttime: 0, finishtime: 3188, fct: 3188, recvtput: 31.37 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+14, src: h42, dst: h35, sport: 5560, dport: 1941, flowsize: 1000, starttime: 0, finishtime: 3189, fct: 3189, recvtput: 31.36 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+2, src: h13, dst: h26, sport: 7940, dport: 6843, flowsize: 1000, starttime: 0, finishtime: 3486, fct: 3486, recvtput: 28.69 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+39, src: h53, dst: h17, sport: 2830, dport: 8642, flowsize: 1000, starttime: 0, finishtime: 3689, fct: 3689, recvtput: 27.11 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+24, src: h2, dst: h29, sport: 3143, dport: 8982, flowsize: 1000, starttime: 0, finishtime: 4021, fct: 4021, recvtput: 24.87 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+33, src: h49, dst: h45, sport: 3412, dport: 6821, flowsize: 1000, starttime: 0, finishtime: 4021, fct: 4021, recvtput: 24.87 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+0, src: h6, dst: h50, sport: 4263, dport: 6687, flowsize: 1000, starttime: 0, finishtime: 4022, fct: 4022, recvtput: 24.86 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+4, src: h8, dst: h22, sport: 2574, dport: 8680, flowsize: 1000, starttime: 0, finishtime: 4104, fct: 4104, recvtput: 24.37 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+10, src: h36, dst: h48, sport: 5409, dport: 5353, flowsize: 1000, starttime: 0, finishtime: 4188, fct: 4188, recvtput: 23.88 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+34, src: h45, dst: h51, sport: 8657, dport: 8121, flowsize: 1000, starttime: 0, finishtime: 4189, fct: 4189, recvtput: 23.87 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+42, src: h46, dst: h20, sport: 5903, dport: 8936, flowsize: 1000, starttime: 0, finishtime: 4520, fct: 4520, recvtput: 22.12 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+7, src: h44, dst: h23, sport: 2495, dport: 4536, flowsize: 1000, starttime: 0, finishtime: 4522, fct: 4522, recvtput: 22.11 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+29, src: h19, dst: h32, sport: 7788, dport: 5214, flowsize: 1000, starttime: 0, finishtime: 5018, fct: 5018, recvtput: 19.93 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+17, src: h4, dst: h15, sport: 7207, dport: 5247, flowsize: 1000, starttime: 0, finishtime: 5019, fct: 5019, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+5, src: h22, dst: h18, sport: 4064, dport: 3280, flowsize: 1000, starttime: 0, finishtime: 5019, fct: 5019, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+19, src: h10, dst: h27, sport: 8863, dport: 4910, flowsize: 1000, starttime: 0, finishtime: 5019, fct: 5019, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+16, src: h25, dst: h4, sport: 1929, dport: 3012, flowsize: 1000, starttime: 0, finishtime: 5020, fct: 5020, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+12, src: h16, dst: h38, sport: 8685, dport: 8375, flowsize: 1000, starttime: 0, finishtime: 5020, fct: 5020, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+46, src: h31, dst: h14, sport: 3422, dport: 4554, flowsize: 1000, starttime: 0, finishtime: 5021, fct: 5021, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+26, src: h21, dst: h33, sport: 6673, dport: 2491, flowsize: 1000, starttime: 0, finishtime: 5021, fct: 5021, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+9, src: h12, dst: h36, sport: 7937, dport: 3680, flowsize: 1000, starttime: 0, finishtime: 5021, fct: 5021, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+47, src: h14, dst: h54, sport: 6030, dport: 3484, flowsize: 1000, starttime: 0, finishtime: 5021, fct: 5021, recvtput: 19.92 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+1, src: h50, dst: h13, sport: 7387, dport: 7395, flowsize: 1000, starttime: 0, finishtime: 5022, fct: 5022, recvtput: 19.91 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+27, src: h33, dst: h24, sport: 8459, dport: 8550, flowsize: 1000, starttime: 0, finishtime: 5022, fct: 5022, recvtput: 19.91 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+20, src: h27, dst: h43, sport: 2180, dport: 8175, flowsize: 1000, starttime: 0, finishtime: 5022, fct: 5022, recvtput: 19.91 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+6, src: h18, dst: h44, sport: 7362, dport: 4989, flowsize: 1000, starttime: 0, finishtime: 5022, fct: 5022, recvtput: 19.91 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
+31, src: h30, dst: h47, sport: 8216, dport: 6626, flowsize: 1000, starttime: 0, finishtime: 5022, fct: 5022, recvtput: 19.91 Gbps, sendtput: 100.0 Gbps, reordering: 0
+
